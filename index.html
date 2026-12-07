@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CD Collection</title>
+<style>
+  :root{
+    --bg:#f6f2ea; --card:#fffdf8; --ink:#1f1b16; --muted:#7a6f62; --line:#e4dccd;
+    --accent:#b4452f; --accent-soft:#f3dcd4; --warn:#a86b00; --warn-soft:#f8ecd2;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+  header{padding:28px 24px 12px;max-width:1200px;margin:0 auto}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:34px;margin:0}
+  .sub{color:var(--muted);margin-top:4px;font-size:14px}
+  .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+  .bar-inner{max-width:1200px;margin:0 auto;padding:12px 24px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  input[type=search],select,.field input,.field select,.field textarea{
+    font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+  input[type=search]{flex:1 1 240px;min-width:180px}
+  button{font:inherit;font-size:14px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}
+  button:hover{border-color:var(--muted)}
+  button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .chips{max-width:1200px;margin:0 auto;padding:10px 24px 0;display:flex;gap:6px;flex-wrap:wrap}
+  .chip{font-size:13px;padding:5px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer}
+  .chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .chip .n{opacity:.6;margin-left:4px}
+  main{max-width:1200px;margin:0 auto;padding:16px 24px 60px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+  .cd{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:pointer;transition:transform .12s, box-shadow .12s}
+  .cd:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.08)}
+  .cover{aspect-ratio:1/1;background:linear-gradient(135deg,#2b2620,#5a4d3f);display:flex;align-items:center;justify-content:center;color:#f6f2ea;text-align:center;padding:12px;font-family:Georgia,serif;font-size:15px;line-height:1.25;position:relative}
+  .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .meta{padding:10px 12px 12px}
+  .title{font-weight:600;font-size:14px;line-height:1.3}
+  .artist{color:var(--muted);font-size:13px;margin-top:2px;line-height:1.3}
+  .tag{display:inline-block;font-size:11px;padding:2px 7px;border-radius:999px;margin-top:6px}
+  .tag.check{background:var(--warn-soft);color:var(--warn)}
+  .tag.unreadable{background:var(--accent-soft);color:var(--accent)}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);cursor:pointer;user-select:none;background:#fbf8f2}
+  tr{cursor:pointer} tbody tr:hover{background:#fbf6ec}
+  .empty{color:var(--muted);text-align:center;padding:60px 0}
+  .admin-only{display:none} body.edit .admin-only{display:inline-flex}
+  .banner{display:none;max-width:1200px;margin:10px auto 0;padding:10px 14px;background:var(--warn-soft);color:#6b4500;border-radius:8px;font-size:14px}
+  body.dirty .banner{display:block}
+  dialog{border:none;border-radius:14px;padding:0;max-width:520px;width:calc(100% - 32px);box-shadow:0 20px 60px rgba(0,0,0,.25)}
+  dialog::backdrop{background:rgba(20,16,12,.45)}
+  .dlg{padding:22px}
+  .dlg h2{font-family:Georgia,serif;font-weight:normal;margin:0 0 4px;font-size:22px}
+  .dlg .big-cover{width:160px;height:160px;border-radius:8px;float:right;margin:0 0 10px 14px;object-fit:cover;background:#ddd}
+  .field{display:flex;flex-direction:column;gap:4px;margin-top:10px;font-size:12px;color:var(--muted)}
+  .field input,.field select,.field textarea{width:100%}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .dlg-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}
+  .dlg-actions .spacer{flex:1}
+  .kv{font-size:14px;margin:4px 0;color:var(--ink)} .kv b{color:var(--muted);font-weight:normal;display:inline-block;width:110px}
+  @media (max-width:520px){ .grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))} header{padding:20px 16px 8px} .bar-inner,main,.chips{padding-left:16px;padding-right:16px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>The CD Collection</h1>
+  <div class="sub" id="summary">Loading…</div>
+</header>
+
+<div class="bar"><div class="bar-inner">
+  <input type="search" id="q" placeholder="Search artist, title, label, catalogue no…">
+  <select id="sort">
+    <option value="artist">Sort: Artist</option>
+    <option value="title">Sort: Title</option>
+    <option value="label">Sort: Label</option>
+    <option value="shelf">Sort: Shelf order</option>
+  </select>
+  <button id="viewBtn" title="Switch view">Table view</button>
+  <button id="coversBtn" title="Look up cover art on MusicBrainz">Show covers</button>
+  <button id="editBtn">Edit</button>
+  <button class="admin-only" id="addBtn">+ Add CD</button>
+  <button class="admin-only primary" id="downloadBtn">Download collection.json</button>
+</div></div>
+
+<div class="banner">You have unsaved changes. Download <b>collection.json</b>, replace the file in your repo and commit — Vercel will publish it.</div>
+<div class="chips" id="genreChips"></div>
+<div class="chips" id="statusChips"></div>
+<main id="main"></main>
+
+<dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
+
+<script>
+const GENRES = ["Rock & Pop","Classical","Jazz & Vocal","Folk","World","Compilation"];
+const STATUS = {ok:"Confirmed", check:"Needs checking", unreadable:"Unreadable"};
+let data = {updated:"", cds:[]};
+let state = {q:"", genre:"All", status:"All", sort:"artist", view:"grid", covers:false, edit:false, sortDir:1};
+let dirty = false;
+
+const store = {
+  get(k){ try{ return JSON.parse(localStorage.getItem(k)); }catch(e){ return null; } },
+  set(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+state.covers = !!store.get("cd:covers");
+state.view = store.get("cd:view") || "grid";
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/^the\s+/,"");
+
+async function load(){
+  try{
+    const r = await fetch("collection.json?" + Date.now());
+    data = await r.json();
+  }catch(e){
+    $("#summary").textContent = "Couldn't load collection.json";
+    return;
+  }
+  render();
+}
+
+function filtered(){
+  const q = norm(state.q);
+  let list = data.cds.filter(c => {
+    if (state.genre !== "All" && c.genre !== state.genre) return false;
+    if (state.status !== "All" && c.status !== state.status) return false;
+    if (!q) return true;
+    return norm([c.artist,c.title,c.label,c.catNo,c.notes,c.genre].join(" ")).includes(q);
+  });
+  const key = state.sort;
+  list.sort((a,b) => {
+    if (key === "shelf") return (a.photo-b.photo || a.position-b.position) * state.sortDir;
+    const A = norm(a[key]) || "￿", B = norm(b[key]) || "￿";
+    return (A.localeCompare(B) || norm(a.title).localeCompare(norm(b.title))) * state.sortDir;
+  });
+  return list;
+}
+
+function render(){
+  const all = data.cds;
+  const need = all.filter(c => c.status !== "ok").length;
+  $("#summary").textContent = `${all.length} CDs` + (need ? ` · ${need} still to identify` : "") + (data.updated ? ` · updated ${data.updated}` : "");
+
+  const gCount = g => all.filter(c => g==="All" || c.genre===g).length;
+  $("#genreChips").innerHTML = ["All",...GENRES].filter(g => gCount(g)).map(g =>
+    `<span class="chip ${state.genre===g?"active":""}" data-genre="${esc(g)}">${esc(g)}<span class="n">${gCount(g)}</span></span>`).join("");
+  const sCount = s => all.filter(c => c.status===s).length;
+  $("#statusChips").innerHTML = (need || state.status!=="All") ? ["All","check","unreadable"].map(s =>
+    `<span class="chip ${state.status===s?"active":""}" data-status="${s}">${s==="All"?"Any status":STATUS[s]}${s!=="All"?`<span class="n">${sCount(s)}</span>`:""}</span>`).join("") : "";
+
+  $("#viewBtn").textContent = state.view==="grid" ? "Table view" : "Grid view";
+  $("#coversBtn").classList.toggle("on", state.covers);
+  $("#editBtn").classList.toggle("on", state.edit);
+  $("#editBtn").textContent = state.edit ? "Done editing" : "Edit";
+  document.body.classList.toggle("edit", state.edit);
+  document.body.classList.toggle("dirty", dirty);
+
+  const list = filtered();
+  if (!list.length){ $("#main").innerHTML = `<div class="empty">No CDs match.</div>`; return; }
+
+  if (state.view === "grid"){
+    $("#main").innerHTML = `<div class="grid">${list.map(c => `
+      <div class="cd" data-id="${c.id}">
+        <div class="cover" data-cover="${c.id}">${esc(c.title || "Unknown")}</div>
+        <div class="meta">
+          <div class="title">${esc(c.title || "Untitled")}</div>
+          <div class="artist">${esc(c.artist || "Unknown artist")}</div>
+          ${c.status!=="ok" ? `<span class="tag ${c.status}">${STATUS[c.status]}</span>` : ""}
+        </div>
+      </div>`).join("")}</div>`;
+    if (state.covers) list.forEach(c => queueCover(c));
+  } else {
+    const th = (k,l) => `<th data-sort="${k}">${l}${state.sort===k?(state.sortDir>0?" ↑":" ↓"):""}</th>`;
+    $("#main").innerHTML = `<table><thead><tr>${th("artist","Artist")}${th("title","Title")}${th("label","Label")}<th>Cat. no.</th><th>Genre</th></tr></thead><tbody>
+      ${list.map(c => `<tr data-id="${c.id}"><td>${esc(c.artist||"—")}</td><td>${esc(c.title||"—")}${c.status!=="ok"?` <span class="tag ${c.status}">${STATUS[c.status]}</span>`:""}</td><td>${esc(c.label)}</td><td>${esc(c.catNo)}</td><td>${esc(c.genre)}</td></tr>`).join("")}
+    </tbody></table>`;
+  }
+}
+
+/* ---------- Cover art (MusicBrainz + Cover Art Archive), cached per browser ---------- */
+const coverQueue = []; let coverBusy = false;
+function coverKey(c){ return "cd:cover:" + norm(c.artist) + "|" + norm(c.title); }
+function paintCover(c, url){
+  const el = document.querySelector(`[data-cover="${c.id}"]`);
+  if (el && url && !el.querySelector("img")){
+    const img = new Image(); img.alt = ""; img.loading = "lazy";
+    img.onerror = () => img.remove(); img.src = url; el.appendChild(img);
+  }
+}
+function queueCover(c){
+  if (!c.title || c.status === "unreadable") return;
+  if (c.cover){ paintCover(c, c.cover); return; }
+  const cached = store.get(coverKey(c));
+  if (cached !== null){ paintCover(c, cached); return; }
+  if (!coverQueue.includes(c)) coverQueue.push(c);
+  runQueue();
+}
+async function runQueue(){
+  if (coverBusy || !coverQueue.length || !state.covers) return;
+  coverBusy = true;
+  const c = coverQueue.shift();
+  try{
+    let artist = (c.artist||"").split(/\s[–-]\s/)[0].split(/[,/]/)[0].trim();
+    const title = c.title.replace(/\(.*?\)/g,"").trim();
+    let q = `releasegroup:"${title}"`;
+    if (artist && artist !== "Various") q += ` AND artist:"${artist}"`;
+    const r = await fetch(`https://musicbrainz.org/ws/2/release-group/?fmt=json&limit=1&query=${encodeURIComponent(q)}`);
+    const j = await r.json();
+    const rg = j["release-groups"]?.[0];
+    const url = (rg && rg.score >= 85) ? `https://coverartarchive.org/release-group/${rg.id}/front-250` : "";
+    store.set(coverKey(c), url);
+    paintCover(c, url);
+  }catch(e){ /* network hiccup: try again next visit */ }
+  setTimeout(() => { coverBusy = false; runQueue(); }, 1100); // MusicBrainz asks for ≤1 request/second
+}
+
+/* ---------- Detail / edit dialog ---------- */
+function openCd(id){
+  const isNew = id === "new";
+  const c = isNew ? {id:Math.max(0,...data.cds.map(x=>x.id))+1, artist:"", title:"", label:"", catNo:"", genre:"Rock & Pop", status:"ok", notes:"", photo:"", position:""}
+                  : data.cds.find(x => x.id == id);
+  if (!c) return;
+  const cover = c.cover || store.get(coverKey(c)) || "";
+  if (!state.edit){
+    $("#dlgBody").innerHTML = `
+      ${cover ? `<img class="big-cover" src="${esc(cover)}" alt="">` : ""}
+      <h2>${esc(c.title || "Untitled")}</h2>
+      <div class="artist" style="font-size:15px;margin-bottom:12px">${esc(c.artist || "Unknown artist")}</div>
+      ${c.label?`<div class="kv"><b>Label</b>${esc(c.label)}</div>`:""}
+      ${c.catNo?`<div class="kv"><b>Catalogue no.</b>${esc(c.catNo)}</div>`:""}
+      ${c.genre?`<div class="kv"><b>Genre</b>${esc(c.genre)}</div>`:""}
+      ${c.status!=="ok"?`<div class="kv"><b>Status</b>${STATUS[c.status]}</div>`:""}
+      ${c.notes?`<div class="kv"><b>Notes</b>${esc(c.notes)}</div>`:""}
+      <div style="clear:both"></div>
+      <div class="dlg-actions">
+        ${c.title?`<a href="https://www.discogs.com/search/?q=${encodeURIComponent((c.artist||"")+" "+c.title)}&type=release" target="_blank" rel="noopener"><button>Find on Discogs</button></a>`:""}
+        <button class="primary" data-close>Close</button>
+      </div>`;
+  } else {
+    const opt = (v,l,cur) => `<option value="${esc(v)}" ${v===cur?"selected":""}>${esc(l)}</option>`;
+    $("#dlgBody").innerHTML = `
+      <h2>${isNew ? "Add a CD" : "Edit CD"}</h2>
+      <form id="cdForm">
+        <label class="field">Artist<input name="artist" value="${esc(c.artist)}"></label>
+        <label class="field">Title<input name="title" value="${esc(c.title)}"></label>
+        <div class="row">
+          <label class="field">Label<input name="label" value="${esc(c.label)}"></label>
+          <label class="field">Catalogue no.<input name="catNo" value="${esc(c.catNo)}"></label>
+        </div>
+        <div class="row">
+          <label class="field">Genre<select name="genre">${opt("","—",c.genre)}${GENRES.map(g=>opt(g,g,c.genre)).join("")}</select></label>
+          <label class="field">Status<select name="status">${Object.entries(STATUS).map(([k,l])=>opt(k,l,c.status)).join("")}</select></label>
+        </div>
+        <label class="field">Cover image URL (optional – overrides the automatic lookup)<input name="cover" value="${esc(c.cover||"")}"></label>
+        <label class="field">Notes<textarea name="notes" rows="2">${esc(c.notes)}</textarea></label>
+        <div class="dlg-actions">
+          ${isNew ? "" : `<button type="button" id="delBtn">Delete</button>`}
+          <span class="spacer"></span>
+          <button type="button" data-close>Cancel</button>
+          <button type="submit" class="primary">Save</button>
+        </div>
+      </form>`;
+    $("#cdForm").onsubmit = e => {
+      e.preventDefault();
+      const f = Object.fromEntries(new FormData(e.target));
+      Object.assign(c, f);
+      if (!c.cover) delete c.cover;
+      if (isNew) data.cds.push(c);
+      markDirty(); $("#dlg").close(); render();
+    };
+    const del = $("#delBtn");
+    if (del) del.onclick = () => {
+      if (!confirm(`Remove "${c.title || "this CD"}" from the catalogue?`)) return;
+      data.cds = data.cds.filter(x => x !== c);
+      markDirty(); $("#dlg").close(); render();
+    };
+  }
+  $("#dlg").showModal();
+}
+function markDirty(){ dirty = true; }
+
+function download(){
+  data.updated = new Date().toISOString().slice(0,10);
+  const blob = new Blob([JSON.stringify(data, null, 1)], {type:"application/json"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = "collection.json"; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  dirty = false; render();
+}
+
+/* ---------- Events ---------- */
+$("#q").addEventListener("input", e => { state.q = e.target.value; render(); });
+$("#sort").addEventListener("change", e => { state.sort = e.target.value; state.sortDir = 1; render(); });
+$("#viewBtn").onclick = () => { state.view = state.view==="grid" ? "table" : "grid"; store.set("cd:view", state.view); render(); };
+$("#coversBtn").onclick = () => { state.covers = !state.covers; store.set("cd:covers", state.covers); if(!state.covers) coverQueue.length = 0; render(); };
+$("#editBtn").onclick = () => { state.edit = !state.edit; render(); };
+$("#addBtn").onclick = () => openCd("new");
+$("#downloadBtn").onclick = download;
+document.addEventListener("click", e => {
+  const g = e.target.closest("[data-genre]"); if (g){ state.genre = g.dataset.genre; render(); return; }
+  const s = e.target.closest("[data-status]"); if (s){ state.status = s.dataset.status; render(); return; }
+  const th = e.target.closest("th[data-sort]"); if (th){ const k = th.dataset.sort; state.sortDir = state.sort===k ? -state.sortDir : 1; state.sort = k; $("#sort").value = k; render(); return; }
+  if (e.target.closest("[data-close]")){ $("#dlg").close(); return; }
+  const card = e.target.closest("[data-id]"); if (card && !e.target.closest("dialog")) openCd(card.dataset.id);
+});
+$("#dlg").addEventListener("click", e => { if (e.target.id === "dlg") $("#dlg").close(); });
+window.addEventListener("beforeunload", e => { if (dirty){ e.preventDefault(); e.returnValue = ""; } });
+
+load();
+</script>
+</body>
+</html>
