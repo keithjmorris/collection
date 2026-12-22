@@ -58,6 +58,12 @@
   .dlg-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}
   .dlg-actions .spacer{flex:1}
   .kv{font-size:14px;margin:4px 0;color:var(--ink)} .kv b{color:var(--muted);font-weight:normal;display:inline-block;width:110px}
+  .cover-row{display:flex;gap:12px;align-items:flex-start}
+  .cover-row img{width:72px;height:72px;object-fit:cover;border-radius:6px;background:#eee;flex:none}
+  .choices{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin-top:8px;max-height:280px;overflow:auto}
+  .pick{padding:4px;text-align:left;font-size:11px;line-height:1.25;color:var(--ink)}
+  .pick img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:4px;display:block;margin-bottom:4px}
+  .pick small{color:var(--muted)}
   @media (max-width:520px){ .grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))} header{padding:20px 16px 8px} .bar-inner,main,.chips{padding-left:16px;padding-right:16px}}
 </style>
 </head>
@@ -76,8 +82,8 @@
     <option value="shelf">Sort: Shelf order</option>
   </select>
   <button id="viewBtn" title="Switch view">Table view</button>
-  <button id="coversBtn" title="Look up cover art on MusicBrainz">Show covers</button>
   <button id="editBtn">Edit</button>
+  <button class="admin-only" id="findCoversBtn" title="Look up covers on MusicBrainz for CDs that don't have one yet">Find covers</button>
   <button class="admin-only" id="addBtn">+ Add CD</button>
   <button class="admin-only primary" id="downloadBtn">Download collection.json</button>
 </div></div>
@@ -100,7 +106,6 @@ const store = {
   get(k){ try{ return JSON.parse(localStorage.getItem(k)); }catch(e){ return null; } },
   set(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 };
-state.covers = !!store.get("cd:covers");
 state.view = store.get("cd:view") || "grid";
 
 const $ = s => document.querySelector(s);
@@ -148,7 +153,6 @@ function render(){
     `<span class="chip ${state.status===s?"active":""}" data-status="${s}">${s==="All"?"Any status":STATUS[s]}${s!=="All"?`<span class="n">${sCount(s)}</span>`:""}</span>`).join("") : "";
 
   $("#viewBtn").textContent = state.view==="grid" ? "Table view" : "Grid view";
-  $("#coversBtn").classList.toggle("on", state.covers);
   $("#editBtn").classList.toggle("on", state.edit);
   $("#editBtn").textContent = state.edit ? "Done editing" : "Edit";
   document.body.classList.toggle("edit", state.edit);
@@ -160,14 +164,13 @@ function render(){
   if (state.view === "grid"){
     $("#main").innerHTML = `<div class="grid">${list.map(c => `
       <div class="cd" data-id="${c.id}">
-        <div class="cover" data-cover="${c.id}">${esc(c.title || "Unknown")}</div>
+        <div class="cover" data-cover="${c.id}">${esc(c.title || "Unknown")}${c.cover ? `<img src="${esc(c.cover)}" alt="" loading="lazy" onerror="this.remove()">` : ""}</div>
         <div class="meta">
           <div class="title">${esc(c.title || "Untitled")}</div>
           <div class="artist">${esc(c.artist || "Unknown artist")}</div>
           ${c.status!=="ok" ? `<span class="tag ${c.status}">${STATUS[c.status]}</span>` : ""}
         </div>
       </div>`).join("")}</div>`;
-    if (state.covers) list.forEach(c => queueCover(c));
   } else {
     const th = (k,l) => `<th data-sort="${k}">${l}${state.sort===k?(state.sortDir>0?" ↑":" ↓"):""}</th>`;
     $("#main").innerHTML = `<table><thead><tr>${th("artist","Artist")}${th("title","Title")}${th("label","Label")}<th>Cat. no.</th><th>Genre</th></tr></thead><tbody>
@@ -176,41 +179,70 @@ function render(){
   }
 }
 
-/* ---------- Cover art (MusicBrainz + Cover Art Archive), cached per browser ---------- */
-const coverQueue = []; let coverBusy = false;
-function coverKey(c){ return "cd:cover:" + norm(c.artist) + "|" + norm(c.title); }
-function paintCover(c, url){
-  const el = document.querySelector(`[data-cover="${c.id}"]`);
-  if (el && url && !el.querySelector("img")){
-    const img = new Image(); img.alt = ""; img.loading = "lazy";
-    img.onerror = () => img.remove(); img.src = url; el.appendChild(img);
+/* ---------- Cover art: looked up on MusicBrainz / Cover Art Archive, then saved in collection.json ---------- */
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+function searchTerms(c){
+  const artist = (c.artist||"").split(/\s[–-]\s/)[0].split(/[,/]/)[0].replace(/\bwith\b.*$/,"").trim();
+  const title = (c.title||"").replace(/\(.*?\)/g,"").replace(/[“”"]/g,"").trim();
+  return {artist, title};
+}
+// Returns up to `limit` MusicBrainz release groups for this CD, best match first.
+async function mbSearch(c, limit){
+  const {artist, title} = searchTerms(c);
+  const esc2 = s => s.replace(/[\\"]/g," ");
+  let q = `releasegroup:"${esc2(title)}"`;
+  if (artist && artist !== "Various") q += ` AND artist:"${esc2(artist)}"`;
+  const r = await fetch(`https://musicbrainz.org/ws/2/release-group/?fmt=json&limit=${limit}&query=${encodeURIComponent(q)}`);
+  if (r.status === 503){ await sleep(3000); return mbSearch(c, limit); }   // rate-limited: wait and retry
+  const j = await r.json();
+  return (j["release-groups"]||[]).map(g => ({
+    id: g.id, score: g.score, title: g.title,
+    artist: (g["artist-credit"]||[]).map(a => a.name + (a.joinphrase||"")).join(""),
+    year: (g["first-release-date"]||"").slice(0,4),
+    url: `https://coverartarchive.org/release-group/${g.id}/front-250`
+  }));
+}
+// Checks that the Cover Art Archive actually has a picture at this address.
+function imageExists(url){
+  return new Promise(res => { const i = new Image(); i.onload = () => res(true); i.onerror = () => res(false); i.src = url; });
+}
+let finding = false;
+async function findCovers(){
+  if (finding){ finding = false; return; }          // second click stops it
+  const todo = data.cds.filter(c => !c.cover && !c.noCover && c.title && c.status !== "unreadable");
+  if (!todo.length){ alert("Every CD already has a cover, or has been checked."); return; }
+  finding = true; let found = 0, i = 0;
+  const btn = $("#findCoversBtn");
+  for (const c of todo){
+    if (!finding) break;
+    i++; btn.textContent = `Stop (${i}/${todo.length}, ${found} found)`;
+    try{
+      const hits = (await mbSearch(c, 3)).filter(h => h.score >= 85);
+      let got = false;
+      for (const h of hits){ if (await imageExists(h.url)){ c.cover = h.url; got = true; found++; break; } }
+      if (!got) c.noCover = true;
+      markDirty();
+      const el = document.querySelector(`[data-cover="${c.id}"]`);
+      if (el && c.cover && !el.querySelector("img")) el.insertAdjacentHTML("beforeend", `<img src="${esc(c.cover)}" alt="" onerror="this.remove()">`);
+    }catch(e){ /* network hiccup: leave this one for next time */ }
+    await sleep(1100);                                 // MusicBrainz asks for at most 1 request a second
   }
+  finding = false; btn.textContent = "Find covers"; render();
+  alert(`Found ${found} covers. Click any CD to check or change its cover, then download collection.json and commit it.`);
 }
-function queueCover(c){
-  if (!c.title || c.status === "unreadable") return;
-  if (c.cover){ paintCover(c, c.cover); return; }
-  const cached = store.get(coverKey(c));
-  if (cached !== null){ paintCover(c, cached); return; }
-  if (!coverQueue.includes(c)) coverQueue.push(c);
-  runQueue();
-}
-async function runQueue(){
-  if (coverBusy || !coverQueue.length || !state.covers) return;
-  coverBusy = true;
-  const c = coverQueue.shift();
+// In the edit dialog: show several possible covers to pick from.
+async function chooseCover(c){
+  const box = $("#coverChoices");
+  box.innerHTML = `<div class="sub">Searching MusicBrainz…</div>`;
   try{
-    let artist = (c.artist||"").split(/\s[–-]\s/)[0].split(/[,/]/)[0].trim();
-    const title = c.title.replace(/\(.*?\)/g,"").trim();
-    let q = `releasegroup:"${title}"`;
-    if (artist && artist !== "Various") q += ` AND artist:"${artist}"`;
-    const r = await fetch(`https://musicbrainz.org/ws/2/release-group/?fmt=json&limit=1&query=${encodeURIComponent(q)}`);
-    const j = await r.json();
-    const rg = j["release-groups"]?.[0];
-    const url = (rg && rg.score >= 85) ? `https://coverartarchive.org/release-group/${rg.id}/front-250` : "";
-    store.set(coverKey(c), url);
-    paintCover(c, url);
-  }catch(e){ /* network hiccup: try again next visit */ }
-  setTimeout(() => { coverBusy = false; runQueue(); }, 1100); // MusicBrainz asks for ≤1 request/second
+    const hits = await mbSearch(c, 8);
+    const ok = [];
+    for (const h of hits) if (await imageExists(h.url)) ok.push(h);
+    box.innerHTML = ok.length ? ok.map(h => `
+      <button type="button" class="pick" data-url="${esc(h.url)}" title="${esc(h.artist)} – ${esc(h.title)} ${h.year}">
+        <img src="${esc(h.url)}" alt=""><span>${esc(h.title)}<br><small>${esc(h.artist)} ${h.year}</small></span>
+      </button>`).join("") : `<div class="sub">No covers found. You can paste an image address instead.</div>`;
+  }catch(e){ box.innerHTML = `<div class="sub">Couldn't reach MusicBrainz just now.</div>`; }
 }
 
 /* ---------- Detail / edit dialog ---------- */
@@ -219,7 +251,7 @@ function openCd(id){
   const c = isNew ? {id:Math.max(0,...data.cds.map(x=>x.id))+1, artist:"", title:"", label:"", catNo:"", genre:"Rock & Pop", status:"ok", notes:"", photo:"", position:""}
                   : data.cds.find(x => x.id == id);
   if (!c) return;
-  const cover = c.cover || store.get(coverKey(c)) || "";
+  const cover = c.cover || "";
   if (!state.edit){
     $("#dlgBody").innerHTML = `
       ${cover ? `<img class="big-cover" src="${esc(cover)}" alt="">` : ""}
@@ -251,7 +283,19 @@ function openCd(id){
           <label class="field">Genre<select name="genre">${opt("","—",c.genre)}${GENRES.map(g=>opt(g,g,c.genre)).join("")}</select></label>
           <label class="field">Status<select name="status">${Object.entries(STATUS).map(([k,l])=>opt(k,l,c.status)).join("")}</select></label>
         </div>
-        <label class="field">Cover image URL (optional – overrides the automatic lookup)<input name="cover" value="${esc(c.cover||"")}"></label>
+        <div class="field">Cover
+          <div class="cover-row">
+            <img id="coverPreview" src="${esc(c.cover||"")}" alt="" ${c.cover?"":'style="visibility:hidden"'}>
+            <div style="flex:1">
+              <input name="cover" id="coverInput" value="${esc(c.cover||"")}" placeholder="Image address, or pick one below">
+              <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">
+                <button type="button" id="chooseCoverBtn">Find possible covers</button>
+                <button type="button" id="clearCoverBtn">No cover</button>
+              </div>
+            </div>
+          </div>
+          <div id="coverChoices" class="choices"></div>
+        </div>
         <label class="field">Notes<textarea name="notes" rows="2">${esc(c.notes)}</textarea></label>
         <div class="dlg-actions">
           ${isNew ? "" : `<button type="button" id="delBtn">Delete</button>`}
@@ -265,9 +309,15 @@ function openCd(id){
       const f = Object.fromEntries(new FormData(e.target));
       Object.assign(c, f);
       if (!c.cover) delete c.cover;
+      if (c.cover) delete c.noCover;
       if (isNew) data.cds.push(c);
       markDirty(); $("#dlg").close(); render();
     };
+    const setCover = url => { $("#coverInput").value = url; const p = $("#coverPreview"); p.src = url; p.style.visibility = url ? "visible" : "hidden"; };
+    $("#chooseCoverBtn").onclick = () => { const f = Object.fromEntries(new FormData($("#cdForm"))); chooseCover({...c, artist:f.artist, title:f.title}); };
+    $("#clearCoverBtn").onclick = () => { setCover(""); c.noCover = true; };
+    $("#coverInput").oninput = e => setCover(e.target.value.trim());
+    $("#coverChoices").onclick = e => { const b = e.target.closest(".pick"); if (b) setCover(b.dataset.url); };
     const del = $("#delBtn");
     if (del) del.onclick = () => {
       if (!confirm(`Remove "${c.title || "this CD"}" from the catalogue?`)) return;
@@ -292,7 +342,7 @@ function download(){
 $("#q").addEventListener("input", e => { state.q = e.target.value; render(); });
 $("#sort").addEventListener("change", e => { state.sort = e.target.value; state.sortDir = 1; render(); });
 $("#viewBtn").onclick = () => { state.view = state.view==="grid" ? "table" : "grid"; store.set("cd:view", state.view); render(); };
-$("#coversBtn").onclick = () => { state.covers = !state.covers; store.set("cd:covers", state.covers); if(!state.covers) coverQueue.length = 0; render(); };
+$("#findCoversBtn").onclick = findCovers;
 $("#editBtn").onclick = () => { state.edit = !state.edit; render(); };
 $("#addBtn").onclick = () => openCd("new");
 $("#downloadBtn").onclick = download;
