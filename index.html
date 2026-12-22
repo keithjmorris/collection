@@ -90,7 +90,7 @@
 <dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
 
 <script>
-const GENRES = ["Rock & Pop","Classical","Jazz & Vocal","Folk","World","Compilation"];
+const GENRES = ["Rock & Pop","Classical","Jazz & Vocal","Soul & R&B","Folk","World","Compilation","Christmas"];
 const STATUS = {ok:"Confirmed", check:"Needs checking", unreadable:"Unreadable"};
 let data = {updated:"", cds:[]};
 let state = {q:"", genre:"All", status:"All", sort:"artist", view:"grid", covers:false, edit:false, sortDir:1};
@@ -128,7 +128,7 @@ function filtered(){
   });
   const key = state.sort;
   list.sort((a,b) => {
-    if (key === "shelf") return (a.photo-b.photo || a.position-b.position) * state.sortDir;
+    if (key === "shelf") return (String(a.photo).localeCompare(String(b.photo), undefined, {numeric:true}) || a.position-b.position) * state.sortDir;
     const A = norm(a[key]) || "￿", B = norm(b[key]) || "￿";
     return (A.localeCompare(B) || norm(a.title).localeCompare(norm(b.title))) * state.sortDir;
   });
@@ -230,6 +230,7 @@ function openCd(id){
       ${c.genre?`<div class="kv"><b>Genre</b>${esc(c.genre)}</div>`:""}
       ${c.status!=="ok"?`<div class="kv"><b>Status</b>${STATUS[c.status]}</div>`:""}
       ${c.notes?`<div class="kv"><b>Notes</b>${esc(c.notes)}</div>`:""}
+      ${c.photo?`<div class="kv"><b>Photo</b>${esc(c.photo)}${c.position?` · position ${c.position}`:""}</div>`:""}
       <div style="clear:both"></div>
       <div class="dlg-actions">
         ${c.title?`<a href="https://www.discogs.com/search/?q=${encodeURIComponent((c.artist||"")+" "+c.title)}&type=release" target="_blank" rel="noopener"><button>Find on Discogs</button></a>`:""}
