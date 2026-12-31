@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "cds": [
   {
    "artist": "The Kinks",
@@ -11,7 +11,8 @@
    "notes": "",
    "id": 1,
    "photo": "IMG_3635",
-   "position": 1
+   "position": 1,
+   "noCover": true
   },
   {
    "artist": "Bob Dylan",
@@ -23,7 +24,8 @@
    "notes": "",
    "id": 2,
    "photo": "IMG_3635",
-   "position": 2
+   "position": 2,
+   "cover": "https://coverartarchive.org/release-group/9c1b8072-eb1d-33d2-af8c-984d46e40902/front-250"
   },
   {
    "artist": "Funkadelic",
@@ -35,7 +37,8 @@
    "notes": "",
    "id": 3,
    "photo": "IMG_3635",
-   "position": 3
+   "position": 3,
+   "cover": "https://coverartarchive.org/release-group/c7c63d0b-f41f-3c6f-99c1-d94c0a5ad61b/front-250"
   },
   {
    "artist": "Santana",
@@ -47,7 +50,8 @@
    "notes": "",
    "id": 4,
    "photo": "IMG_3635",
-   "position": 4
+   "position": 4,
+   "cover": "https://coverartarchive.org/release-group/d8564d47-cbc9-40b4-9e71-b93031f4c87a/front-250"
   },
   {
    "artist": "The Jimi Hendrix Experience",
@@ -59,7 +63,8 @@
    "notes": "",
    "id": 5,
    "photo": "IMG_3635",
-   "position": 5
+   "position": 5,
+   "cover": "https://coverartarchive.org/release-group/791fdbb8-b19c-4d33-9ba4-d2d2f35abec6/front-250"
   },
   {
    "artist": "The Jimi Hendrix Experience",
@@ -71,7 +76,8 @@
    "notes": "",
    "id": 6,
    "photo": "IMG_3635",
-   "position": 6
+   "position": 6,
+   "cover": "https://coverartarchive.org/release-group/47ba2d59-5544-34a4-b108-dc08c0956298/front-250"
   },
   {
    "artist": "Simon and Garfunkel",
@@ -83,7 +89,8 @@
    "notes": "",
    "id": 7,
    "photo": "IMG_3635",
-   "position": 7
+   "position": 7,
+   "cover": "https://coverartarchive.org/release-group/907ee2bb-aabe-4146-89c9-7e61120508d3/front-250"
   },
   {
    "artist": "The Beach Boys",
@@ -95,7 +102,8 @@
    "notes": "",
    "id": 8,
    "photo": "IMG_3635",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/fdd96703-7b21-365e-bdea-38029fbeb84e/front-250"
   },
   {
    "artist": "The Beach Boys",
@@ -107,7 +115,8 @@
    "notes": "",
    "id": 9,
    "photo": "IMG_3635",
-   "position": 9
+   "position": 9,
+   "cover": "https://coverartarchive.org/release-group/458f48ac-5063-3384-a65d-6963e3d18304/front-250"
   },
   {
    "artist": "The Beach Boys",
@@ -119,7 +128,8 @@
    "notes": "",
    "id": 10,
    "photo": "IMG_3635",
-   "position": 10
+   "position": 10,
+   "cover": "https://coverartarchive.org/release-group/59bc119c-0642-3d5f-9451-03a82f5358f1/front-250"
   },
   {
    "artist": "Rod Stewart",
@@ -131,7 +141,8 @@
    "notes": "",
    "id": 11,
    "photo": "IMG_3635",
-   "position": 11
+   "position": 11,
+   "cover": "https://coverartarchive.org/release-group/d4e7be0c-6db3-372e-aee6-e048dbb9ac51/front-250"
   },
   {
    "artist": "Eric Clapton",
@@ -143,7 +154,8 @@
    "notes": "",
    "id": 12,
    "photo": "IMG_3635",
-   "position": 12
+   "position": 12,
+   "cover": "https://coverartarchive.org/release-group/ced848a4-b94b-3f34-b08b-6dc8bf8aed8f/front-250"
   },
   {
    "artist": "Raya Real",
@@ -155,7 +167,8 @@
    "notes": "",
    "id": 13,
    "photo": "IMG_3635",
-   "position": 13
+   "position": 13,
+   "noCover": true
   },
   {
    "artist": "Kaiser Chiefs",
@@ -167,7 +180,8 @@
    "notes": "",
    "id": 14,
    "photo": "IMG_3635",
-   "position": 14
+   "position": 14,
+   "cover": "https://coverartarchive.org/release-group/74c91805-fa46-3cea-bfe3-66ea4292b759/front-250"
   },
   {
    "artist": "",
@@ -191,7 +205,8 @@
    "notes": "",
    "id": 16,
    "photo": "IMG_3635",
-   "position": 16
+   "position": 16,
+   "cover": "https://coverartarchive.org/release-group/01a27079-9e3d-323d-8c13-9f78ab04905f/front-250"
   },
   {
    "artist": "The Rolling Stones",
@@ -203,7 +218,8 @@
    "notes": "Title in faded red text",
    "id": 17,
    "photo": "IMG_3635",
-   "position": 17
+   "position": 17,
+   "cover": "https://coverartarchive.org/release-group/cc0ef7ba-01f1-3faf-8238-b63369ff5d2b/front-250"
   },
   {
    "artist": "",
@@ -227,7 +243,8 @@
    "notes": "",
    "id": 19,
    "photo": "IMG_3635",
-   "position": 19
+   "position": 19,
+   "cover": "https://coverartarchive.org/release-group/4838a3c9-fd2b-30a5-83eb-e32545b5d7fc/front-250"
   },
   {
    "artist": "The Beach Boys",
@@ -239,7 +256,8 @@
    "notes": "",
    "id": 20,
    "photo": "IMG_3634",
-   "position": 1
+   "position": 1,
+   "cover": "https://coverartarchive.org/release-group/df74ef26-fef1-38de-b789-454bd35b40e5/front-250"
   },
   {
    "artist": "Crosby, Stills, Nash & Young",
@@ -251,7 +269,8 @@
    "notes": "",
    "id": 21,
    "photo": "IMG_3634",
-   "position": 2
+   "position": 2,
+   "cover": "https://coverartarchive.org/release-group/74208545-32b9-408b-af41-54ac3f30c960/front-250"
   },
   {
    "artist": "The Beatles",
@@ -263,7 +282,8 @@
    "notes": "",
    "id": 22,
    "photo": "IMG_3634",
-   "position": 3
+   "position": 3,
+   "cover": "https://coverartarchive.org/release-group/9f7a4c28-8fa2-3113-929c-c47a9f7982c3/front-250"
   },
   {
    "artist": "The Beatles",
@@ -275,7 +295,8 @@
    "notes": "",
    "id": 23,
    "photo": "IMG_3634",
-   "position": 4
+   "position": 4,
+   "cover": "https://coverartarchive.org/release-group/ce50ab64-52d6-3e8e-93a4-5e6358dbc849/front-250"
   },
   {
    "artist": "John Lennon",
@@ -287,7 +308,8 @@
    "notes": "",
    "id": 24,
    "photo": "IMG_3634",
-   "position": 5
+   "position": 5,
+   "cover": "https://coverartarchive.org/release-group/12a3c103-41e5-4da0-aea3-e5a4150abdcd/front-250"
   },
   {
    "artist": "King Crimson",
@@ -299,7 +321,8 @@
    "notes": "",
    "id": 25,
    "photo": "IMG_3634",
-   "position": 6
+   "position": 6,
+   "cover": "https://coverartarchive.org/release-group/a50636b5-5233-3329-a7f3-dba3d0e00ef7/front-250"
   },
   {
    "artist": "King Crimson",
@@ -311,7 +334,8 @@
    "notes": "",
    "id": 26,
    "photo": "IMG_3634",
-   "position": 7
+   "position": 7,
+   "cover": "https://coverartarchive.org/release-group/ef9dfb95-3217-3006-84e2-92037460eb27/front-250"
   },
   {
    "artist": "King Crimson",
@@ -323,7 +347,8 @@
    "notes": "",
    "id": 27,
    "photo": "IMG_3634",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/abe5a8ec-20c9-3d49-bb2d-4c371bf1ef25/front-250"
   },
   {
    "artist": "King Crimson",
@@ -335,7 +360,8 @@
    "notes": "",
    "id": 28,
    "photo": "IMG_3634",
-   "position": 9
+   "position": 9,
+   "cover": "https://coverartarchive.org/release-group/294ffbbb-75bb-3f65-b309-94a99fa3c194/front-250"
   },
   {
    "artist": "King Crimson",
@@ -347,7 +373,8 @@
    "notes": "",
    "id": 29,
    "photo": "IMG_3634",
-   "position": 10
+   "position": 10,
+   "cover": "https://coverartarchive.org/release-group/e65ee097-180e-3116-8b68-599b177947b8/front-250"
   },
   {
    "artist": "King Crimson",
@@ -359,7 +386,8 @@
    "notes": "",
    "id": 30,
    "photo": "IMG_3634",
-   "position": 11
+   "position": 11,
+   "cover": "https://coverartarchive.org/release-group/6d655093-4a0b-32ca-8d0e-b497d6ac781d/front-250"
   },
   {
    "artist": "Pink Floyd",
@@ -371,7 +399,8 @@
    "notes": "Second copy? Same catalogue number as the one in IMG_3637",
    "id": 31,
    "photo": "IMG_3634",
-   "position": 12
+   "position": 12,
+   "cover": "https://coverartarchive.org/release-group/f5093c06-23e3-404f-aeaa-40f72885ee3a/front-250"
   },
   {
    "artist": "The Beatles",
@@ -383,7 +412,8 @@
    "notes": "",
    "id": 32,
    "photo": "IMG_3634",
-   "position": 13
+   "position": 13,
+   "cover": "https://coverartarchive.org/release-group/9162580e-5df4-32de-80cc-f45a8d8a9b1d/front-250"
   },
   {
    "artist": "",
@@ -407,7 +437,8 @@
    "notes": "",
    "id": 34,
    "photo": "IMG_3634",
-   "position": 15
+   "position": 15,
+   "cover": "https://coverartarchive.org/release-group/72d15666-99a7-321e-b1f3-a3f8c09dff9f/front-250"
   },
   {
    "artist": "The Beatles",
@@ -419,7 +450,8 @@
    "notes": "",
    "id": 35,
    "photo": "IMG_3634",
-   "position": 16
+   "position": 16,
+   "cover": "https://coverartarchive.org/release-group/dca03435-8adb-30a5-ba82-5a162267ff38/front-250"
   },
   {
    "artist": "Bob Dylan",
@@ -431,7 +463,8 @@
    "notes": "",
    "id": 36,
    "photo": "IMG_3634",
-   "position": 17
+   "position": 17,
+   "cover": "https://coverartarchive.org/release-group/fc325dd3-73ed-36aa-9c77-6b65a958e3cf/front-250"
   },
   {
    "artist": "Bob Dylan",
@@ -443,7 +476,8 @@
    "notes": "",
    "id": 37,
    "photo": "IMG_3634",
-   "position": 18
+   "position": 18,
+   "cover": "https://coverartarchive.org/release-group/b70e1d6d-dc14-30a0-81a0-24e80da9faba/front-250"
   },
   {
    "artist": "Van Morrison",
@@ -455,7 +489,8 @@
    "notes": "",
    "id": 38,
    "photo": "IMG_3634",
-   "position": 19
+   "position": 19,
+   "cover": "https://coverartarchive.org/release-group/7d568f14-d86e-3584-97d0-c1824599de04/front-250"
   },
   {
    "artist": "The Velvet Underground & Nico",
@@ -467,7 +502,8 @@
    "notes": "",
    "id": 39,
    "photo": "IMG_3633",
-   "position": 1
+   "position": 1,
+   "cover": "https://coverartarchive.org/release-group/5cbd9d7b-597a-3c5e-bfd1-c2b364215560/front-250"
   },
   {
    "artist": "Cream",
@@ -479,7 +515,8 @@
    "notes": "",
    "id": 40,
    "photo": "IMG_3633",
-   "position": 2
+   "position": 2,
+   "cover": "https://coverartarchive.org/release-group/96b843c8-c5d9-3312-8f41-9ed06bbb2acd/front-250"
   },
   {
    "artist": "The Blow Monkeys",
@@ -491,7 +528,8 @@
    "notes": "",
    "id": 41,
    "photo": "IMG_3633",
-   "position": 3
+   "position": 3,
+   "cover": "https://coverartarchive.org/release-group/25b7ebef-0a35-3426-90a8-0effa8f87226/front-250"
   },
   {
    "artist": "The Smiths",
@@ -503,7 +541,8 @@
    "notes": "",
    "id": 42,
    "photo": "IMG_3633",
-   "position": 4
+   "position": 4,
+   "cover": "https://coverartarchive.org/release-group/9a1d8a6b-b4d2-3371-ae9d-7fd8631313d2/front-250"
   },
   {
    "artist": "Morrissey",
@@ -515,7 +554,8 @@
    "notes": "",
    "id": 43,
    "photo": "IMG_3633",
-   "position": 5
+   "position": 5,
+   "noCover": true
   },
   {
    "artist": "Morrissey",
@@ -527,7 +567,8 @@
    "notes": "",
    "id": 44,
    "photo": "IMG_3633",
-   "position": 6
+   "position": 6,
+   "cover": "https://coverartarchive.org/release-group/e04c4d2e-d4d9-3ce3-b3f9-53a7e695506c/front-250"
   },
   {
    "artist": "Morrissey",
@@ -539,7 +580,8 @@
    "notes": "",
    "id": 45,
    "photo": "IMG_3633",
-   "position": 7
+   "position": 7,
+   "cover": "https://coverartarchive.org/release-group/a7b797f2-7ada-30be-9d94-7b4687a3e450/front-250"
   },
   {
    "artist": "The Smiths",
@@ -551,7 +593,8 @@
    "notes": "",
    "id": 46,
    "photo": "IMG_3633",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/0d56a04c-045a-37db-bcc3-6c7099e94f16/front-250"
   },
   {
    "artist": "Morrissey",
@@ -563,7 +606,8 @@
    "notes": "",
    "id": 47,
    "photo": "IMG_3633",
-   "position": 9
+   "position": 9,
+   "cover": "https://coverartarchive.org/release-group/627c18bf-ce65-3f4d-8695-cc0431933e3f/front-250"
   },
   {
    "artist": "Morrissey",
@@ -575,7 +619,8 @@
    "notes": "",
    "id": 48,
    "photo": "IMG_3633",
-   "position": 10
+   "position": 10,
+   "cover": "https://coverartarchive.org/release-group/005909de-978b-3450-a820-c89b7dae787a/front-250"
   },
   {
    "artist": "The Smiths",
@@ -587,7 +632,8 @@
    "notes": "",
    "id": 49,
    "photo": "IMG_3633",
-   "position": 11
+   "position": 11,
+   "cover": "https://coverartarchive.org/release-group/987715ca-eb75-3aeb-bb5e-84bc3428962b/front-250"
   },
   {
    "artist": "Paul Simon",
@@ -599,7 +645,8 @@
    "notes": "",
    "id": 50,
    "photo": "IMG_3633",
-   "position": 12
+   "position": 12,
+   "cover": "https://coverartarchive.org/release-group/19847822-1430-3380-9cf1-bc45545b34ac/front-250"
   },
   {
    "artist": "Sheryl Crow",
@@ -611,7 +658,8 @@
    "notes": "",
    "id": 51,
    "photo": "IMG_3633",
-   "position": 13
+   "position": 13,
+   "cover": "https://coverartarchive.org/release-group/04ea2ea1-9ef0-4e57-8866-b2275be3ae21/front-250"
   },
   {
    "artist": "",
@@ -635,7 +683,8 @@
    "notes": "",
    "id": 53,
    "photo": "IMG_3633",
-   "position": 15
+   "position": 15,
+   "noCover": true
   },
   {
    "artist": "Various",
@@ -647,7 +696,8 @@
    "notes": "",
    "id": 54,
    "photo": "IMG_3633",
-   "position": 16
+   "position": 16,
+   "noCover": true
   },
   {
    "artist": "Various",
@@ -659,7 +709,8 @@
    "notes": "Pale spine at far left; read from the earlier photo",
    "id": 55,
    "photo": "IMG_3632",
-   "position": 1
+   "position": 1,
+   "noCover": true
   },
   {
    "artist": "Green Day",
@@ -671,7 +722,8 @@
    "notes": "",
    "id": 56,
    "photo": "IMG_3632",
-   "position": 2
+   "position": 2,
+   "cover": "https://coverartarchive.org/release-group/04ee747f-ab6e-3963-bcd0-caba5b8a9c31/front-250"
   },
   {
    "artist": "Mike Oldfield",
@@ -683,7 +735,8 @@
    "notes": "",
    "id": 57,
    "photo": "IMG_3632",
-   "position": 3
+   "position": 3,
+   "cover": "https://coverartarchive.org/release-group/1082b88c-a2c4-36a3-834f-126405c20dc3/front-250"
   },
   {
    "artist": "Transvision Vamp",
@@ -695,7 +748,8 @@
    "notes": "",
    "id": 58,
    "photo": "IMG_3632",
-   "position": 4
+   "position": 4,
+   "cover": "https://coverartarchive.org/release-group/e4d159b4-bd9a-38ba-82d7-5157396a7771/front-250"
   },
   {
    "artist": "The Human League",
@@ -707,7 +761,8 @@
    "notes": "",
    "id": 59,
    "photo": "IMG_3632",
-   "position": 5
+   "position": 5,
+   "cover": "https://coverartarchive.org/release-group/dd6db9d0-338e-3029-a3a8-4629b36b7a6e/front-250"
   },
   {
    "artist": "Spandau Ballet",
@@ -719,7 +774,8 @@
    "notes": "",
    "id": 60,
    "photo": "IMG_3632",
-   "position": 6
+   "position": 6,
+   "cover": "https://coverartarchive.org/release-group/280b4778-2777-416e-be83-a5eec9a9924e/front-250"
   },
   {
    "artist": "U2",
@@ -731,7 +787,8 @@
    "notes": "",
    "id": 61,
    "photo": "IMG_3632",
-   "position": 7
+   "position": 7,
+   "cover": "https://coverartarchive.org/release-group/f997cb8f-f393-46e5-87eb-5a152e0a2480/front-250"
   },
   {
    "artist": "Sting",
@@ -743,7 +800,8 @@
    "notes": "",
    "id": 62,
    "photo": "IMG_3632",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/57389a2d-1570-364f-a83c-a382d0f5aafc/front-250"
   },
   {
    "artist": "Jamiroquai",
@@ -755,7 +813,8 @@
    "notes": "",
    "id": 63,
    "photo": "IMG_3632",
-   "position": 9
+   "position": 9,
+   "cover": "https://coverartarchive.org/release-group/4b5e5a6f-c941-384c-8508-a4fee1dfcec4/front-250"
   },
   {
    "artist": "Coldplay",
@@ -767,7 +826,8 @@
    "notes": "",
    "id": 64,
    "photo": "IMG_3632",
-   "position": 10
+   "position": 10,
+   "cover": "https://coverartarchive.org/release-group/1dc4c347-a1db-32aa-b14f-bc9cc507b843/front-250"
   },
   {
    "artist": "The Sleepy Jackson",
@@ -779,7 +839,8 @@
    "notes": "",
    "id": 65,
    "photo": "IMG_3632",
-   "position": 11
+   "position": 11,
+   "cover": "https://coverartarchive.org/release-group/55dc98a7-e9ee-3943-b787-c38f90d2a734/front-250"
   },
   {
    "artist": "Various",
@@ -791,7 +852,8 @@
    "notes": "",
    "id": 66,
    "photo": "IMG_3632",
-   "position": 12
+   "position": 12,
+   "cover": "https://coverartarchive.org/release-group/d7829035-fc8e-46a4-acfa-3e14f9142682/front-250"
   },
   {
    "artist": "The Verve",
@@ -803,7 +865,8 @@
    "notes": "",
    "id": 67,
    "photo": "IMG_3632",
-   "position": 13
+   "position": 13,
+   "cover": "https://coverartarchive.org/release-group/3dd0c8e4-af53-3605-9c20-f27c7635fb60/front-250"
   },
   {
    "artist": "Talking Heads",
@@ -815,7 +878,8 @@
    "notes": "",
    "id": 68,
    "photo": "IMG_3632",
-   "position": 14
+   "position": 14,
+   "cover": "https://coverartarchive.org/release-group/6c54c0f4-8e2c-3ae5-b30b-509ab83ee092/front-250"
   },
   {
    "artist": "Neil Young",
@@ -827,7 +891,8 @@
    "notes": "",
    "id": 69,
    "photo": "IMG_3632",
-   "position": 15
+   "position": 15,
+   "cover": "https://coverartarchive.org/release-group/5d78e3ef-6742-3ee2-b003-9dbabc14a9d1/front-250"
   },
   {
    "artist": "Primal Scream",
@@ -839,7 +904,8 @@
    "notes": "",
    "id": 70,
    "photo": "IMG_3632",
-   "position": 16
+   "position": 16,
+   "cover": "https://coverartarchive.org/release-group/a9c9cda6-d92f-3022-9a54-0053e58eca25/front-250"
   },
   {
    "artist": "The Smiths",
@@ -851,7 +917,8 @@
    "notes": "",
    "id": 71,
    "photo": "IMG_3632",
-   "position": 17
+   "position": 17,
+   "cover": "https://coverartarchive.org/release-group/53bcf9cf-db1e-3887-80f5-9f23c87a0f64/front-250"
   },
   {
    "artist": "The Smiths",
@@ -863,7 +930,8 @@
    "notes": "",
    "id": 72,
    "photo": "IMG_3632",
-   "position": 18
+   "position": 18,
+   "cover": "https://coverartarchive.org/release-group/1c45795e-ae29-3af3-a247-0608abe2dca3/front-250"
   },
   {
    "artist": "The Smiths",
@@ -875,7 +943,8 @@
    "notes": "",
    "id": 73,
    "photo": "IMG_3632",
-   "position": 19
+   "position": 19,
+   "cover": "https://coverartarchive.org/release-group/06f67633-7767-3e1a-a4c3-a3d4e7622afa/front-250"
   },
   {
    "artist": "The Smiths",
@@ -887,7 +956,8 @@
    "notes": "",
    "id": 74,
    "photo": "IMG_3632",
-   "position": 20
+   "position": 20,
+   "cover": "https://coverartarchive.org/release-group/d8dde278-482c-3cc8-a530-fea70476f3a5/front-250"
   },
   {
    "artist": "The Smiths",
@@ -899,7 +969,8 @@
    "notes": "",
    "id": 75,
    "photo": "IMG_3632",
-   "position": 21
+   "position": 21,
+   "cover": "https://coverartarchive.org/release-group/91811b68-aa6e-35b3-a5e1-6a2733eb6ae9/front-250"
   },
   {
    "artist": "The Velvet Underground",
@@ -911,7 +982,8 @@
    "notes": "",
    "id": 76,
    "photo": "IMG_3632",
-   "position": 22
+   "position": 22,
+   "cover": "https://coverartarchive.org/release-group/4be9d91f-6ed7-34b8-aa5e-45be79819273/front-250"
   },
   {
    "artist": "The Art of Noise",
@@ -923,7 +995,8 @@
    "notes": "",
    "id": 77,
    "photo": "IMG_3631",
-   "position": 1
+   "position": 1,
+   "cover": "https://coverartarchive.org/release-group/32602c3f-9c01-3f47-b069-38a6ba02f226/front-250"
   },
   {
    "artist": "Grace Jones",
@@ -935,7 +1008,8 @@
    "notes": "",
    "id": 78,
    "photo": "IMG_3631",
-   "position": 2
+   "position": 2,
+   "cover": "https://coverartarchive.org/release-group/e70bbd60-3144-3d4e-99d1-9e2dba4a39a0/front-250"
   },
   {
    "artist": "The Who",
@@ -947,7 +1021,8 @@
    "notes": "",
    "id": 79,
    "photo": "IMG_3631",
-   "position": 3
+   "position": 3,
+   "noCover": true
   },
   {
    "artist": "Julian Cope",
@@ -959,7 +1034,8 @@
    "notes": "",
    "id": 80,
    "photo": "IMG_3631",
-   "position": 4
+   "position": 4,
+   "cover": "https://coverartarchive.org/release-group/a68285b5-0604-3071-862d-a1880118a569/front-250"
   },
   {
    "artist": "Vaughan Williams – Willcocks, Rose",
@@ -971,7 +1047,8 @@
    "notes": "",
    "id": 81,
    "photo": "IMG_3631",
-   "position": 5
+   "position": 5,
+   "noCover": true
   },
   {
    "artist": "Various",
@@ -983,7 +1060,8 @@
    "notes": "Only the title is legible",
    "id": 82,
    "photo": "IMG_3631",
-   "position": 6
+   "position": 6,
+   "noCover": true
   },
   {
    "artist": "Various",
@@ -995,7 +1073,8 @@
    "notes": "",
    "id": 83,
    "photo": "IMG_3631",
-   "position": 7
+   "position": 7,
+   "cover": "https://coverartarchive.org/release-group/b80996c8-8cb3-44e8-8b7b-0cfc498419aa/front-250"
   },
   {
    "artist": "Verdi – Chicago Symphony Orchestra, Riccardo Muti",
@@ -1007,7 +1086,8 @@
    "notes": "",
    "id": 84,
    "photo": "IMG_3631",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/acdcc22b-0f36-4cb0-9813-9251d3389606/front-250"
   },
   {
    "artist": "Te Kanawa, Alagna, Hampson",
@@ -1019,7 +1099,8 @@
    "notes": "",
    "id": 85,
    "photo": "IMG_3631",
-   "position": 9
+   "position": 9,
+   "noCover": true
   },
   {
    "artist": "Various",
@@ -1031,7 +1112,8 @@
    "notes": "",
    "id": 86,
    "photo": "IMG_3631",
-   "position": 10
+   "position": 10,
+   "noCover": true
   },
   {
    "artist": "Various",
@@ -1043,7 +1125,8 @@
    "notes": "",
    "id": 87,
    "photo": "IMG_3631",
-   "position": 11
+   "position": 11,
+   "cover": "https://coverartarchive.org/release-group/15d8a796-7bf8-4f35-b42d-0ee3eef20751/front-250"
   },
   {
    "artist": "Jerry Garcia",
@@ -1055,7 +1138,8 @@
    "notes": "",
    "id": 88,
    "photo": "IMG_3631",
-   "position": 12
+   "position": 12,
+   "cover": "https://coverartarchive.org/release-group/da07817a-4c17-35fc-a28a-7eb636ac0a52/front-250"
   },
   {
    "artist": "The Doobie Brothers",
@@ -1067,7 +1151,8 @@
    "notes": "",
    "id": 89,
    "photo": "IMG_3631",
-   "position": 13
+   "position": 13,
+   "cover": "https://coverartarchive.org/release-group/028a4d76-c004-3cf5-a7dd-81bffa429a73/front-250"
   },
   {
    "artist": "Elvis Costello and the Attractions",
@@ -1079,7 +1164,8 @@
    "notes": "",
    "id": 90,
    "photo": "IMG_3631",
-   "position": 14
+   "position": 14,
+   "cover": "https://coverartarchive.org/release-group/768857a3-99bf-36c2-b39e-9e16be5673f1/front-250"
   },
   {
    "artist": "Elvis Costello and the Attractions",
@@ -1091,7 +1177,8 @@
    "notes": "",
    "id": 91,
    "photo": "IMG_3631",
-   "position": 15
+   "position": 15,
+   "cover": "https://coverartarchive.org/release-group/8172d1b5-ffb8-3da7-a74a-a27eb4a0d3ff/front-250"
   },
   {
    "artist": "Kirsty MacColl",
@@ -1103,7 +1190,8 @@
    "notes": "",
    "id": 92,
    "photo": "IMG_3631",
-   "position": 16
+   "position": 16,
+   "cover": "https://coverartarchive.org/release-group/a844c744-db88-312b-b60d-c233058d3d8b/front-250"
   },
   {
    "artist": "Various",
@@ -1115,7 +1203,8 @@
    "notes": "",
    "id": 93,
    "photo": "IMG_3631",
-   "position": 17
+   "position": 17,
+   "cover": "https://coverartarchive.org/release-group/e43cbbad-4ad7-355a-af3b-f5d87c400b00/front-250"
   },
   {
    "artist": "Tears for Fears",
@@ -1127,7 +1216,8 @@
    "notes": "",
    "id": 94,
    "photo": "IMG_3631",
-   "position": 18
+   "position": 18,
+   "cover": "https://coverartarchive.org/release-group/006e43eb-257f-3a51-92a5-ee641b8b61d2/front-250"
   },
   {
    "artist": "Doves",
@@ -1139,7 +1229,8 @@
    "notes": "",
    "id": 95,
    "photo": "IMG_3631",
-   "position": 19
+   "position": 19,
+   "cover": "https://coverartarchive.org/release-group/1e2c0296-4bd4-3628-a9e5-483104109011/front-250"
   },
   {
    "artist": "The Style Council",
@@ -1151,7 +1242,8 @@
    "notes": "",
    "id": 96,
    "photo": "IMG_3630",
-   "position": 1
+   "position": 1,
+   "cover": "https://coverartarchive.org/release-group/f7783c7a-27f5-3f2e-bef8-a9de48b5a74b/front-250"
   },
   {
    "artist": "Echo & the Bunnymen",
@@ -1163,7 +1255,8 @@
    "notes": "",
    "id": 97,
    "photo": "IMG_3630",
-   "position": 2
+   "position": 2,
+   "cover": "https://coverartarchive.org/release-group/46fede18-af8f-472f-a7f6-14274417cfce/front-250"
   },
   {
    "artist": "Kate Bush",
@@ -1175,7 +1268,8 @@
    "notes": "",
    "id": 98,
    "photo": "IMG_3630",
-   "position": 3
+   "position": 3,
+   "cover": "https://coverartarchive.org/release-group/460a3322-cbda-3a69-a376-22c35ee5732e/front-250"
   },
   {
    "artist": "Tracy Chapman",
@@ -1187,7 +1281,8 @@
    "notes": "",
    "id": 99,
    "photo": "IMG_3630",
-   "position": 4
+   "position": 4,
+   "cover": "https://coverartarchive.org/release-group/a738bdf1-f610-30aa-9ae7-9a4f90d6f2d7/front-250"
   },
   {
    "artist": "Frankie Goes to Hollywood",
@@ -1199,7 +1294,8 @@
    "notes": "",
    "id": 100,
    "photo": "IMG_3630",
-   "position": 5
+   "position": 5,
+   "cover": "https://coverartarchive.org/release-group/d87ba0e7-5d8f-3f7d-afbb-3bf641550c93/front-250"
   },
   {
    "artist": "Alanis Morissette",
@@ -1211,7 +1307,8 @@
    "notes": "",
    "id": 101,
    "photo": "IMG_3630",
-   "position": 6
+   "position": 6,
+   "cover": "https://coverartarchive.org/release-group/ee3d18ed-d6a8-37c7-a964-41bbdb6d59f1/front-250"
   },
   {
    "artist": "The Killers",
@@ -1223,7 +1320,8 @@
    "notes": "",
    "id": 102,
    "photo": "IMG_3630",
-   "position": 7
+   "position": 7,
+   "cover": "https://coverartarchive.org/release-group/e8c09b4e-33ae-368b-8f70-24b4e14fb9ad/front-250"
   },
   {
    "artist": "Big Country",
@@ -1235,7 +1333,8 @@
    "notes": "",
    "id": 103,
    "photo": "IMG_3630",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/54459dcf-4964-3c22-ad08-bb2f4dfa4131/front-250"
   },
   {
    "artist": "Big Country",
@@ -1247,7 +1346,8 @@
    "notes": "",
    "id": 104,
    "photo": "IMG_3630",
-   "position": 9
+   "position": 9,
+   "cover": "https://coverartarchive.org/release-group/c58a4ff8-9702-38ae-8929-ff694745c587/front-250"
   },
   {
    "artist": "Love",
@@ -1259,7 +1359,8 @@
    "notes": "",
    "id": 105,
    "photo": "IMG_3630",
-   "position": 10
+   "position": 10,
+   "cover": "https://coverartarchive.org/release-group/c7035bc6-6101-326f-992c-401d451c1716/front-250"
   },
   {
    "artist": "R.E.M.",
@@ -1271,7 +1372,8 @@
    "notes": "",
    "id": 106,
    "photo": "IMG_3630",
-   "position": 11
+   "position": 11,
+   "cover": "https://coverartarchive.org/release-group/8d6d044d-0d8f-3764-ae5a-c364473baaff/front-250"
   },
   {
    "artist": "Terry Riley",
@@ -1283,7 +1385,8 @@
    "notes": "",
    "id": 107,
    "photo": "IMG_3630",
-   "position": 12
+   "position": 12,
+   "cover": "https://coverartarchive.org/release-group/3db7b171-5aa1-326c-82cd-08e9b0d74ab6/front-250"
   },
   {
    "artist": "The Style Council",
@@ -1295,7 +1398,8 @@
    "notes": "",
    "id": 108,
    "photo": "IMG_3630",
-   "position": 13
+   "position": 13,
+   "cover": "https://coverartarchive.org/release-group/f0c77a59-1012-35e3-91c9-3cab1ebc2b74/front-250"
   },
   {
    "artist": "The Style Council",
@@ -1307,7 +1411,8 @@
    "notes": "",
    "id": 109,
    "photo": "IMG_3630",
-   "position": 14
+   "position": 14,
+   "cover": "https://coverartarchive.org/release-group/49081a6f-8f76-3159-aba2-8527126d9384/front-250"
   },
   {
    "artist": "David Bowie",
@@ -1319,7 +1424,8 @@
    "notes": "",
    "id": 110,
    "photo": "IMG_3630",
-   "position": 15
+   "position": 15,
+   "cover": "https://coverartarchive.org/release-group/f6a51281-56c4-3538-b915-65a9d4eb29b5/front-250"
   },
   {
    "artist": "David Bowie",
@@ -1331,7 +1437,8 @@
    "notes": "",
    "id": 111,
    "photo": "IMG_3630",
-   "position": 16
+   "position": 16,
+   "cover": "https://coverartarchive.org/release-group/9eccd731-ccf8-3614-a4b8-82ec6d2d3ab5/front-250"
   },
   {
    "artist": "David Bowie",
@@ -1343,7 +1450,8 @@
    "notes": "",
    "id": 112,
    "photo": "IMG_3630",
-   "position": 17
+   "position": 17,
+   "cover": "https://coverartarchive.org/release-group/cf7e5583-586c-406d-926d-ac4c74875881/front-250"
   },
   {
    "artist": "David Bowie",
@@ -1355,7 +1463,8 @@
    "notes": "",
    "id": 113,
    "photo": "IMG_3630",
-   "position": 18
+   "position": 18,
+   "cover": "https://coverartarchive.org/release-group/743b0b2e-a23a-3182-950e-232f8cb0dfb7/front-250"
   },
   {
    "artist": "David Bowie",
@@ -1367,7 +1476,8 @@
    "notes": "",
    "id": 114,
    "photo": "IMG_3630",
-   "position": 19
+   "position": 19,
+   "cover": "https://coverartarchive.org/release-group/6c9ae3dd-32ad-472c-96be-69d0a3536261/front-250"
   },
   {
    "artist": "David Bowie",
@@ -1379,7 +1489,8 @@
    "notes": "",
    "id": 115,
    "photo": "IMG_3630",
-   "position": 20
+   "position": 20,
+   "cover": "https://coverartarchive.org/release-group/686cdbd1-b400-32d8-8cb8-9317a2e41a58/front-250"
   },
   {
    "artist": "Counting Crows",
@@ -1391,7 +1502,8 @@
    "notes": "",
    "id": 116,
    "photo": "IMG_3630",
-   "position": 21
+   "position": 21,
+   "cover": "https://coverartarchive.org/release-group/d00f8031-a164-36a5-b537-66cab8fdb7b1/front-250"
   },
   {
    "artist": "The Killers",
@@ -1403,7 +1515,8 @@
    "notes": "",
    "id": 117,
    "photo": "IMG_3630",
-   "position": 22
+   "position": 22,
+   "cover": "https://coverartarchive.org/release-group/e5ae2682-f6cb-327d-9e5e-8e055fb5b094/front-250"
   },
   {
    "artist": "Steve Miller Band",
@@ -1415,7 +1528,8 @@
    "notes": "",
    "id": 118,
    "photo": "IMG_3630",
-   "position": 23
+   "position": 23,
+   "cover": "https://coverartarchive.org/release-group/12a6deb4-9158-4d1d-b74d-6a53435f860f/front-250"
   },
   {
    "artist": "",
@@ -1439,7 +1553,8 @@
    "notes": "",
    "id": 120,
    "photo": "IMG_3641",
-   "position": 2
+   "position": 2,
+   "cover": "https://coverartarchive.org/release-group/5dd8363e-f064-320b-9bec-fd123c40009c/front-250"
   },
   {
    "artist": "John Coltrane",
@@ -1451,7 +1566,8 @@
    "notes": "",
    "id": 121,
    "photo": "IMG_3641",
-   "position": 3
+   "position": 3,
+   "cover": "https://coverartarchive.org/release-group/c63baaaa-10c0-4b86-ad7e-1f39d7e2eccc/front-250"
   },
   {
    "artist": "Various",
@@ -1463,7 +1579,8 @@
    "notes": "",
    "id": 122,
    "photo": "IMG_3641",
-   "position": 4
+   "position": 4,
+   "cover": "https://coverartarchive.org/release-group/8cb712ee-14cc-4658-abd4-feacdab6bc34/front-250"
   },
   {
    "artist": "Nina Simone",
@@ -1475,7 +1592,8 @@
    "notes": "",
    "id": 123,
    "photo": "IMG_3641",
-   "position": 5
+   "position": 5,
+   "cover": "https://coverartarchive.org/release-group/45366797-2066-35d5-90f9-0c1920e2fa10/front-250"
   },
   {
    "artist": "Thelonious Monk",
@@ -1487,7 +1605,8 @@
    "notes": "",
    "id": 124,
    "photo": "IMG_3641",
-   "position": 6
+   "position": 6,
+   "cover": "https://coverartarchive.org/release-group/f66a5732-0f54-38a5-9aef-2e7844838ac1/front-250"
   },
   {
    "artist": "Miles Davis",
@@ -1499,7 +1618,8 @@
    "notes": "",
    "id": 125,
    "photo": "IMG_3641",
-   "position": 7
+   "position": 7,
+   "cover": "https://coverartarchive.org/release-group/6477da93-2286-4919-a898-031caa34c307/front-250"
   },
   {
    "artist": "Mumford & Sons",
@@ -1511,7 +1631,8 @@
    "notes": "",
    "id": 126,
    "photo": "IMG_3641",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/e563060b-344f-4e6c-9e34-52ccf8d6254a/front-250"
   },
   {
    "artist": "Steely Dan",
@@ -1523,7 +1644,8 @@
    "notes": "",
    "id": 127,
    "photo": "IMG_3641",
-   "position": 9
+   "position": 9,
+   "cover": "https://coverartarchive.org/release-group/8588c5a5-b491-37a4-8d51-2227346a072e/front-250"
   },
   {
    "artist": "Steely Dan",
@@ -1535,7 +1657,8 @@
    "notes": "",
    "id": 128,
    "photo": "IMG_3641",
-   "position": 10
+   "position": 10,
+   "cover": "https://coverartarchive.org/release-group/85e7ce76-d90c-38e5-972f-1bc83da21d06/front-250"
   },
   {
    "artist": "Steely Dan",
@@ -1547,7 +1670,8 @@
    "notes": "",
    "id": 129,
    "photo": "IMG_3641",
-   "position": 11
+   "position": 11,
+   "cover": "https://coverartarchive.org/release-group/586013b7-6cb0-39d4-b3cc-702b665fd830/front-250"
   },
   {
    "artist": "Steely Dan",
@@ -1559,7 +1683,8 @@
    "notes": "",
    "id": 130,
    "photo": "IMG_3641",
-   "position": 12
+   "position": 12,
+   "cover": "https://coverartarchive.org/release-group/5c938587-b4cd-3d6c-9f9e-a87492a2c9de/front-250"
   },
   {
    "artist": "Andy Williams",
@@ -1571,7 +1696,8 @@
    "notes": "",
    "id": 131,
    "photo": "IMG_3641",
-   "position": 13
+   "position": 13,
+   "cover": "https://coverartarchive.org/release-group/a70dfd91-7d32-43d2-a417-e33799f1e16b/front-250"
   },
   {
    "artist": "Neil Diamond",
@@ -1583,7 +1709,8 @@
    "notes": "",
    "id": 132,
    "photo": "IMG_3641",
-   "position": 14
+   "position": 14,
+   "cover": "https://coverartarchive.org/release-group/72f4e983-262b-4f4b-9c28-16eca3ff8d5a/front-250"
   },
   {
    "artist": "Miles Davis",
@@ -1595,7 +1722,8 @@
    "notes": "Thin red spine; Tutu is a guess from the first photo",
    "id": 133,
    "photo": "IMG_3641",
-   "position": 15
+   "position": 15,
+   "cover": "https://coverartarchive.org/release-group/44a7c417-f4ce-31d3-9e81-2f370126526f/front-250"
   },
   {
    "artist": "Miles Davis",
@@ -1607,7 +1735,8 @@
    "notes": "",
    "id": 134,
    "photo": "IMG_3641",
-   "position": 16
+   "position": 16,
+   "cover": "https://coverartarchive.org/release-group/903d5fe8-ab43-33b2-9411-6738af50de19/front-250"
   },
   {
    "artist": "",
@@ -1631,7 +1760,8 @@
    "notes": "",
    "id": 136,
    "photo": "IMG_3641",
-   "position": 18
+   "position": 18,
+   "cover": "https://coverartarchive.org/release-group/343f1fa3-bd8e-372f-a195-f4a8af0b1216/front-250"
   },
   {
    "artist": "Steely Dan",
@@ -1643,7 +1773,8 @@
    "notes": "",
    "id": 137,
    "photo": "IMG_3641",
-   "position": 19
+   "position": 19,
+   "cover": "https://coverartarchive.org/release-group/a5b292d7-f237-386e-a25e-fa30916544f1/front-250"
   },
   {
    "artist": "Various",
@@ -1655,7 +1786,8 @@
    "notes": "",
    "id": 138,
    "photo": "IMG_3640",
-   "position": 1
+   "position": 1,
+   "noCover": true
   },
   {
    "artist": "Georgie Fame",
@@ -1667,7 +1799,8 @@
    "notes": "",
    "id": 139,
    "photo": "IMG_3640",
-   "position": 2
+   "position": 2,
+   "cover": "https://coverartarchive.org/release-group/59a25bff-fc68-45ea-b8d5-4bf34f8d4452/front-250"
   },
   {
    "artist": "Tony Bennett",
@@ -1679,7 +1812,8 @@
    "notes": "",
    "id": 140,
    "photo": "IMG_3640",
-   "position": 3
+   "position": 3,
+   "cover": "https://coverartarchive.org/release-group/eed50c39-5d50-4365-97e4-00aefc34e646/front-250"
   },
   {
    "artist": "",
@@ -1691,7 +1825,8 @@
    "notes": "Title legible; artist name too faint",
    "id": 141,
    "photo": "IMG_3640",
-   "position": 4
+   "position": 4,
+   "cover": "https://coverartarchive.org/release-group/c093c0a3-10a7-4c94-85d0-2712acff894e/front-250"
   },
   {
    "artist": "Air",
@@ -1703,7 +1838,8 @@
    "notes": "",
    "id": 142,
    "photo": "IMG_3640",
-   "position": 5
+   "position": 5,
+   "cover": "https://coverartarchive.org/release-group/b0bf2b77-b8cf-32f6-8893-9741d757b400/front-250"
   },
   {
    "artist": "Caravan",
@@ -1715,7 +1851,8 @@
    "notes": "",
    "id": 143,
    "photo": "IMG_3640",
-   "position": 6
+   "position": 6,
+   "cover": "https://coverartarchive.org/release-group/291c5ab1-5c4e-3898-993c-0416f9b38a65/front-250"
   },
   {
    "artist": "Caravan",
@@ -1727,7 +1864,8 @@
    "notes": "",
    "id": 144,
    "photo": "IMG_3640",
-   "position": 7
+   "position": 7,
+   "cover": "https://coverartarchive.org/release-group/fd4ce682-00e7-32af-9253-c1347f57d0d6/front-250"
   },
   {
    "artist": "Stevie Wonder",
@@ -1739,7 +1877,8 @@
    "notes": "",
    "id": 145,
    "photo": "IMG_3640",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/ea88b09b-fd34-33cf-a3e5-25a3a2fb4c6f/front-250"
   },
   {
    "artist": "Stevie Wonder",
@@ -1751,7 +1890,8 @@
    "notes": "",
    "id": 146,
    "photo": "IMG_3640",
-   "position": 9
+   "position": 9,
+   "cover": "https://coverartarchive.org/release-group/95e58ee5-5421-38b0-a937-803b004c7ae8/front-250"
   },
   {
    "artist": "Stevie Wonder",
@@ -1763,7 +1903,8 @@
    "notes": "",
    "id": 147,
    "photo": "IMG_3640",
-   "position": 10
+   "position": 10,
+   "cover": "https://coverartarchive.org/release-group/e626b377-74c5-3b97-8f16-8cef5e1c04ea/front-250"
   },
   {
    "artist": "Stevie Wonder",
@@ -1775,7 +1916,8 @@
    "notes": "",
    "id": 148,
    "photo": "IMG_3640",
-   "position": 11
+   "position": 11,
+   "cover": "https://coverartarchive.org/release-group/58c6d809-bfa7-3b25-acf3-a99d53402b08/front-250"
   },
   {
    "artist": "Burt Bacharach",
@@ -1787,7 +1929,8 @@
    "notes": "",
    "id": 149,
    "photo": "IMG_3640",
-   "position": 12
+   "position": 12,
+   "cover": "https://coverartarchive.org/release-group/7d1915f5-d04a-3645-9f75-573ae615bfd7/front-250"
   },
   {
    "artist": "Beth Orton",
@@ -1799,7 +1942,8 @@
    "notes": "",
    "id": 150,
    "photo": "IMG_3640",
-   "position": 13
+   "position": 13,
+   "cover": "https://coverartarchive.org/release-group/46a7a251-b22e-33b4-8696-0024513dce3c/front-250"
   },
   {
    "artist": "Barry White",
@@ -1811,7 +1955,8 @@
    "notes": "",
    "id": 151,
    "photo": "IMG_3640",
-   "position": 14
+   "position": 14,
+   "cover": "￼https://i.ebayimg.com/images/g/bOwAAeSwSgFqSx8j/s-l1600.jpg"
   },
   {
    "artist": "John Coltrane",
@@ -1823,7 +1968,8 @@
    "notes": "",
    "id": 152,
    "photo": "IMG_3640",
-   "position": 15
+   "position": 15,
+   "cover": "https://coverartarchive.org/release-group/77cf47ba-58cd-3f3d-a5f9-79bf89860421/front-250"
   },
   {
    "artist": "Marlena Shaw",
@@ -1835,7 +1981,8 @@
    "notes": "",
    "id": 153,
    "photo": "IMG_3640",
-   "position": 16
+   "position": 16,
+   "cover": "https://coverartarchive.org/release-group/f2d8cfc4-a2b3-3fa0-abde-c723072df605/front-250"
   },
   {
    "artist": "Miles Davis",
@@ -1847,7 +1994,8 @@
    "notes": "",
    "id": 154,
    "photo": "IMG_3640",
-   "position": 17
+   "position": 17,
+   "cover": "https://coverartarchive.org/release-group/8e8a594f-2175-38c7-a871-abb68ec363e7/front-250"
   },
   {
    "artist": "Charlie Parker",
@@ -1859,7 +2007,8 @@
    "notes": "",
    "id": 155,
    "photo": "IMG_3640",
-   "position": 18
+   "position": 18,
+   "cover": "https://coverartarchive.org/release-group/564ef828-5e65-348b-b32d-5950b393bd3c/front-250"
   },
   {
    "artist": "Various",
@@ -1871,7 +2020,8 @@
    "notes": "",
    "id": 156,
    "photo": "IMG_3640",
-   "position": 19
+   "position": 19,
+   "cover": "https://coverartarchive.org/release-group/73a50983-6709-3a60-88ff-3373d8eeef03/front-250"
   },
   {
    "artist": "Various",
@@ -1883,7 +2033,8 @@
    "notes": "",
    "id": 157,
    "photo": "IMG_3640",
-   "position": 20
+   "position": 20,
+   "cover": "https://coverartarchive.org/release-group/f69b14b4-fd90-4659-8d70-a7db0eedf59e/front-250"
   },
   {
    "artist": "John Lee Hooker",
@@ -1895,7 +2046,8 @@
    "notes": "",
    "id": 158,
    "photo": "IMG_3640",
-   "position": 21
+   "position": 21,
+   "cover": "https://coverartarchive.org/release-group/132850bf-cddb-398d-97e6-234a8044b323/front-250"
   },
   {
    "artist": "Hank Mobley",
@@ -1907,7 +2059,8 @@
    "notes": "",
    "id": 159,
    "photo": "IMG_3640",
-   "position": 22
+   "position": 22,
+   "cover": "https://coverartarchive.org/release-group/46daf388-efd3-3fea-8cb9-824991a0d866/front-250"
   },
   {
    "artist": "Various",
@@ -1919,7 +2072,8 @@
    "notes": "",
    "id": 160,
    "photo": "IMG_3640",
-   "position": 23
+   "position": 23,
+   "cover": "https://coverartarchive.org/release-group/f63cd8f9-0efd-3e57-bc87-e91af3ec8f19/front-250"
   },
   {
    "artist": "Holst / Rimsky-Korsakov – Svetlanov, The Philharmonia",
@@ -1931,7 +2085,8 @@
    "notes": "",
    "id": 161,
    "photo": "IMG_3639",
-   "position": 1
+   "position": 1,
+   "noCover": true
   },
   {
    "artist": "Franz Ferdinand",
@@ -1943,7 +2098,8 @@
    "notes": "",
    "id": 162,
    "photo": "IMG_3639",
-   "position": 2
+   "position": 2,
+   "cover": "https://coverartarchive.org/release-group/d2865bd5-ed06-496d-b5c1-e05d8fcac1dc/front-250"
   },
   {
    "artist": "Mussorgsky – Maazel, The Cleveland Orchestra",
@@ -1955,7 +2111,8 @@
    "notes": "",
    "id": 163,
    "photo": "IMG_3639",
-   "position": 3
+   "position": 3,
+   "cover": "https://coverartarchive.org/release-group/07a3ea8b-b007-4f5e-b882-db34b5e9b8c6/front-250"
   },
   {
    "artist": "Carreras, Domingo, Pavarotti with Mehta",
@@ -1967,7 +2124,8 @@
    "notes": "",
    "id": 164,
    "photo": "IMG_3639",
-   "position": 4
+   "position": 4,
+   "noCover": true
   },
   {
    "artist": "Domingo, Carreras, Pavarotti",
@@ -1979,7 +2137,8 @@
    "notes": "",
    "id": 165,
    "photo": "IMG_3639",
-   "position": 5
+   "position": 5,
+   "noCover": true
   },
   {
    "artist": "Carreras, Domingo, Berganza, Kraus, Caballé",
@@ -1991,7 +2150,8 @@
    "notes": "",
    "id": 166,
    "photo": "IMG_3639",
-   "position": 6
+   "position": 6,
+   "noCover": true
   },
   {
    "artist": "Pavarotti, Sutherland, Domingo, Te Kanawa, Carreras",
@@ -2003,7 +2163,8 @@
    "notes": "",
    "id": 167,
    "photo": "IMG_3639",
-   "position": 7
+   "position": 7,
+   "cover": "https://coverartarchive.org/release-group/9db00975-9d2d-4c05-931f-6673d5dd9f5d/front-250"
   },
   {
    "artist": "Andrea Bocelli",
@@ -2015,7 +2176,8 @@
    "notes": "",
    "id": 168,
    "photo": "IMG_3639",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/ba9c1c8a-1210-43d6-a395-8e8511e21e22/front-250"
   },
   {
    "artist": "Vivaldi – La Serenissima, Adrian Chandler",
@@ -2027,7 +2189,8 @@
    "notes": "",
    "id": 169,
    "photo": "IMG_3639",
-   "position": 9
+   "position": 9,
+   "cover": "https://coverartarchive.org/release-group/45601e96-d2c3-4403-982c-fb6d3f59b631/front-250"
   },
   {
    "artist": "Mendelssohn – Lü Jia, Orchestra del Teatro Giuseppe Verdi di Trieste",
@@ -2039,7 +2202,8 @@
    "notes": "",
    "id": 170,
    "photo": "IMG_3639",
-   "position": 10
+   "position": 10,
+   "cover": "https://coverartarchive.org/release-group/39ad7cb7-fe7a-42bc-b3c5-6785ad343953/front-250"
   },
   {
    "artist": "The Rolling Stones",
@@ -2051,7 +2215,8 @@
    "notes": "",
    "id": 171,
    "photo": "IMG_3639",
-   "position": 11
+   "position": 11,
+   "cover": "https://coverartarchive.org/release-group/e82ba8db-3712-3de0-bbe5-0311b89db7e2/front-250"
   },
   {
    "artist": "The Rolling Stones",
@@ -2063,7 +2228,8 @@
    "notes": "",
    "id": 172,
    "photo": "IMG_3639",
-   "position": 12
+   "position": 12,
+   "cover": "https://coverartarchive.org/release-group/2525aaf4-6f61-4ce1-9e7c-c5b1003c00f2/front-250"
   },
   {
    "artist": "Mendelssohn – Lü Jia, Orchestra del Teatro Giuseppe Verdi di Trieste",
@@ -2075,7 +2241,8 @@
    "notes": "",
    "id": 173,
    "photo": "IMG_3639",
-   "position": 13
+   "position": 13,
+   "cover": "https://coverartarchive.org/release-group/7efc31e6-bf71-4025-a6dc-e8a69b69a713/front-250"
   },
   {
    "artist": "The Rolling Stones",
@@ -2087,7 +2254,8 @@
    "notes": "",
    "id": 174,
    "photo": "IMG_3639",
-   "position": 14
+   "position": 14,
+   "cover": "https://coverartarchive.org/release-group/4a4213d0-f224-3d51-bcca-476f61162681/front-250"
   },
   {
    "artist": "The Jam",
@@ -2099,7 +2267,8 @@
    "notes": "",
    "id": 175,
    "photo": "IMG_3639",
-   "position": 15
+   "position": 15,
+   "cover": "https://coverartarchive.org/release-group/7c87cb03-ee8f-3e99-ad4f-4a9b89c41202/front-250"
   },
   {
    "artist": "Kasabian",
@@ -2111,7 +2280,8 @@
    "notes": "",
    "id": 176,
    "photo": "IMG_3639",
-   "position": 16
+   "position": 16,
+   "cover": "https://coverartarchive.org/release-group/6a5a0cc6-245e-3e29-a143-c1bab026def6/front-250"
   },
   {
    "artist": "Arctic Monkeys",
@@ -2123,7 +2293,8 @@
    "notes": "",
    "id": 177,
    "photo": "IMG_3639",
-   "position": 17
+   "position": 17,
+   "cover": "https://coverartarchive.org/release-group/6c9c4985-3628-3070-b956-b538f30c9bea/front-250"
   },
   {
    "artist": "",
@@ -2147,7 +2318,8 @@
    "notes": "",
    "id": 179,
    "photo": "IMG_3639",
-   "position": 19
+   "position": 19,
+   "noCover": true
   },
   {
    "artist": "Erik Satie",
@@ -2159,7 +2331,8 @@
    "notes": "",
    "id": 180,
    "photo": "IMG_3639",
-   "position": 20
+   "position": 20,
+   "noCover": true
   },
   {
    "artist": "Various",
@@ -2171,7 +2344,8 @@
    "notes": "",
    "id": 181,
    "photo": "IMG_3639",
-   "position": 21
+   "position": 21,
+   "cover": "https://coverartarchive.org/release-group/14c157cc-9a9e-34db-ba40-8f5cc2c046d6/front-250"
   },
   {
    "artist": "Joni Mitchell",
@@ -2183,7 +2357,8 @@
    "notes": "",
    "id": 182,
    "photo": "IMG_3638",
-   "position": 1
+   "position": 1,
+   "cover": "https://coverartarchive.org/release-group/42d725fb-a8b7-388c-8866-3b02789af326/front-250"
   },
   {
    "artist": "Joni Mitchell",
@@ -2195,7 +2370,8 @@
    "notes": "",
    "id": 183,
    "photo": "IMG_3638",
-   "position": 2
+   "position": 2,
+   "cover": "https://coverartarchive.org/release-group/169a1a7e-f91e-3b10-a136-d94eba6eee2e/front-250"
   },
   {
    "artist": "Joni Mitchell",
@@ -2207,7 +2383,8 @@
    "notes": "",
    "id": 184,
    "photo": "IMG_3638",
-   "position": 3
+   "position": 3,
+   "cover": "https://coverartarchive.org/release-group/b04408f3-7a41-30f0-89c0-eba1efea3aae/front-250"
   },
   {
    "artist": "Joni Mitchell",
@@ -2219,7 +2396,8 @@
    "notes": "",
    "id": 185,
    "photo": "IMG_3638",
-   "position": 4
+   "position": 4,
+   "cover": "https://coverartarchive.org/release-group/3bd19e28-698e-3b7e-a8ec-f872bf001651/front-250"
   },
   {
    "artist": "Donovan",
@@ -2231,7 +2409,8 @@
    "notes": "",
    "id": 186,
    "photo": "IMG_3638",
-   "position": 5
+   "position": 5,
+   "cover": "https://coverartarchive.org/release-group/ec6987e7-2aa9-3b42-b176-d87a6c586008/front-250"
   },
   {
    "artist": "Vivaldi – Carmignola, Venice Baroque Orchestra, Marcon",
@@ -2243,7 +2422,8 @@
    "notes": "",
    "id": 187,
    "photo": "IMG_3638",
-   "position": 6
+   "position": 6,
+   "cover": "https://coverartarchive.org/release-group/f700e0a1-3132-48df-adba-f4dfbeca2df3/front-250"
   },
   {
    "artist": "Brahms – LSO, Bernard Haitink",
@@ -2255,7 +2435,8 @@
    "notes": "",
    "id": 188,
    "photo": "IMG_3638",
-   "position": 7
+   "position": 7,
+   "noCover": true
   },
   {
    "artist": "Mozart",
@@ -2267,7 +2448,8 @@
    "notes": "",
    "id": 189,
    "photo": "IMG_3638",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/2f73b8a7-c7a8-319c-b966-45aa88fe5810/front-250"
   },
   {
    "artist": "Angela Gheorghiu, Roberto Alagna",
@@ -2279,7 +2461,8 @@
    "notes": "",
    "id": 190,
    "photo": "IMG_3638",
-   "position": 9
+   "position": 9,
+   "cover": "https://coverartarchive.org/release-group/b493eca2-cf26-354f-be5f-20e7c2b01ee5/front-250"
   },
   {
    "artist": "Elvis Costello",
@@ -2291,7 +2474,8 @@
    "notes": "",
    "id": 191,
    "photo": "IMG_3638",
-   "position": 10
+   "position": 10,
+   "cover": "https://coverartarchive.org/release-group/c7a4740f-2729-3895-8498-08c521886a95/front-250"
   },
   {
    "artist": "Mendelssohn – Lü Jia, Orchestra e Coro del Teatro Giuseppe Verdi di Trieste",
@@ -2303,7 +2487,8 @@
    "notes": "",
    "id": 192,
    "photo": "IMG_3638",
-   "position": 11
+   "position": 11,
+   "cover": "https://coverartarchive.org/release-group/ca48316e-4782-4e75-8c23-64dc0c63562a/front-250"
   },
   {
    "artist": "Stravinsky – Danish National Radio SO, Kitajenko",
@@ -2315,7 +2500,8 @@
    "notes": "",
    "id": 193,
    "photo": "IMG_3638",
-   "position": 12
+   "position": 12,
+   "noCover": true
   },
   {
    "artist": "Fuchs / Weber – Paul Meyer, Carmina Quartet",
@@ -2327,7 +2513,8 @@
    "notes": "",
    "id": 194,
    "photo": "IMG_3638",
-   "position": 13
+   "position": 13,
+   "cover": "https://coverartarchive.org/release-group/c7e91a3e-34b9-4822-a45e-4952231eb371/front-250"
   },
   {
    "artist": "Prokofiev – Marriner",
@@ -2339,7 +2526,8 @@
    "notes": "",
    "id": 195,
    "photo": "IMG_3638",
-   "position": 14
+   "position": 14,
+   "noCover": true
   },
   {
    "artist": "Prokofiev / Shostakovich",
@@ -2351,7 +2539,8 @@
    "notes": "",
    "id": 196,
    "photo": "IMG_3638",
-   "position": 15
+   "position": 15,
+   "noCover": true
   },
   {
    "artist": "Prokofiev – Maazel, The Cleveland Orchestra",
@@ -2363,7 +2552,8 @@
    "notes": "",
    "id": 197,
    "photo": "IMG_3638",
-   "position": 16
+   "position": 16,
+   "cover": "https://coverartarchive.org/release-group/04e5ceb0-3b69-4b4c-afc7-63a6a10c39e1/front-250"
   },
   {
    "artist": "Yes",
@@ -2375,7 +2565,8 @@
    "notes": "",
    "id": 198,
    "photo": "IMG_3637",
-   "position": 1
+   "position": 1,
+   "cover": "https://coverartarchive.org/release-group/b1176e7b-fa2e-3b28-959a-d8f55b5b6ccf/front-250"
   },
   {
    "artist": "Joni Mitchell",
@@ -2387,7 +2578,8 @@
    "notes": "",
    "id": 199,
    "photo": "IMG_3637",
-   "position": 2
+   "position": 2,
+   "cover": "https://coverartarchive.org/release-group/5ffcbfc1-5624-3b54-a9e6-a8d5f89fa4d4/front-250"
   },
   {
    "artist": "The Dukes of Stratosphear",
@@ -2399,7 +2591,8 @@
    "notes": "",
    "id": 200,
    "photo": "IMG_3637",
-   "position": 3
+   "position": 3,
+   "cover": "https://coverartarchive.org/release-group/4142c6c7-e14c-3be2-81b6-30ca172b0e9c/front-250"
   },
   {
    "artist": "Jefferson Airplane",
@@ -2411,7 +2604,8 @@
    "notes": "",
    "id": 201,
    "photo": "IMG_3637",
-   "position": 4
+   "position": 4,
+   "cover": "https://coverartarchive.org/release-group/2769de04-0934-3d70-ad47-17c824c385fc/front-250"
   },
   {
    "artist": "Jefferson Airplane",
@@ -2423,7 +2617,8 @@
    "notes": "",
    "id": 202,
    "photo": "IMG_3637",
-   "position": 5
+   "position": 5,
+   "cover": "https://coverartarchive.org/release-group/a4f9d4f4-c2db-3134-9143-2afe22c0f061/front-250"
   },
   {
    "artist": "Various",
@@ -2435,7 +2630,8 @@
    "notes": "",
    "id": 203,
    "photo": "IMG_3637",
-   "position": 6
+   "position": 6,
+   "noCover": true
   },
   {
    "artist": "Pink Floyd",
@@ -2447,7 +2643,8 @@
    "notes": "",
    "id": 204,
    "photo": "IMG_3637",
-   "position": 7
+   "position": 7,
+   "cover": "https://coverartarchive.org/release-group/f5093c06-23e3-404f-aeaa-40f72885ee3a/front-250"
   },
   {
    "artist": "Pink Floyd",
@@ -2459,7 +2656,8 @@
    "notes": "Read from the earlier photo; probably one of the thin sleeves next to Dark Side",
    "id": 205,
    "photo": "IMG_3637",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/4e98c9b4-92f6-3049-b9da-a1088b623672/front-250"
   },
   {
    "artist": "Bob Marley & The Wailers",
@@ -2471,7 +2669,8 @@
    "notes": "",
    "id": 206,
    "photo": "IMG_3637",
-   "position": 9
+   "position": 9,
+   "cover": "https://coverartarchive.org/release-group/03170256-02c9-44c7-abad-e0ea3dd47c22/front-250"
   },
   {
    "artist": "Fleet Foxes",
@@ -2483,7 +2682,8 @@
    "notes": "Large folded sleeve; read from the earlier photo",
    "id": 207,
    "photo": "IMG_3637",
-   "position": 10
+   "position": 10,
+   "cover": "https://coverartarchive.org/release-group/f65f28b8-8cc0-47b6-a9d5-a8c40f52b64b/front-250"
   },
   {
    "artist": "T. Rex",
@@ -2495,7 +2695,8 @@
    "notes": "",
    "id": 208,
    "photo": "IMG_3637",
-   "position": 11
+   "position": 11,
+   "noCover": true
   },
   {
    "artist": "Toots & The Maytals",
@@ -2507,7 +2708,8 @@
    "notes": "",
    "id": 209,
    "photo": "IMG_3637",
-   "position": 12
+   "position": 12,
+   "noCover": true
   },
   {
    "artist": "Grateful Dead",
@@ -2519,7 +2721,8 @@
    "notes": "",
    "id": 210,
    "photo": "IMG_3637",
-   "position": 13
+   "position": 13,
+   "cover": "https://coverartarchive.org/release-group/994c2c59-d32f-304e-8f53-bda17a254f52/front-250"
   },
   {
    "artist": "Grateful Dead",
@@ -2531,7 +2734,8 @@
    "notes": "",
    "id": 211,
    "photo": "IMG_3637",
-   "position": 14
+   "position": 14,
+   "cover": "https://coverartarchive.org/release-group/6fdb82d8-9aee-35ed-8092-8434866bab7f/front-250"
   },
   {
    "artist": "The Beatles",
@@ -2543,7 +2747,8 @@
    "notes": "",
    "id": 212,
    "photo": "IMG_3637",
-   "position": 15
+   "position": 15,
+   "cover": "https://coverartarchive.org/release-group/8b7c6e7f-88ba-3db6-80ba-d9a088222ba3/front-250"
   },
   {
    "artist": "Various",
@@ -2555,7 +2760,8 @@
    "notes": "",
    "id": 213,
    "photo": "IMG_3636",
-   "position": 1
+   "position": 1,
+   "noCover": true
   },
   {
    "artist": "Elvis Presley",
@@ -2567,7 +2773,8 @@
    "notes": "",
    "id": 214,
    "photo": "IMG_3636",
-   "position": 2
+   "position": 2,
+   "cover": "https://coverartarchive.org/release-group/43ec9157-f695-31c1-b652-3ba60834c1f8/front-250"
   },
   {
    "artist": "Elvis Presley",
@@ -2579,7 +2786,8 @@
    "notes": "",
    "id": 215,
    "photo": "IMG_3636",
-   "position": 3
+   "position": 3,
+   "cover": "https://coverartarchive.org/release-group/6159f1d8-c058-367a-be51-3b3e476c9c7c/front-250"
   },
   {
    "artist": "Lighthouse Family",
@@ -2591,7 +2799,8 @@
    "notes": "",
    "id": 216,
    "photo": "IMG_3636",
-   "position": 4
+   "position": 4,
+   "cover": "https://coverartarchive.org/release-group/9cc117b7-50d7-3ea1-add4-eb9e1f552a20/front-250"
   },
   {
    "artist": "Harry Connick, Jr. Trio",
@@ -2603,7 +2812,8 @@
    "notes": "",
    "id": 217,
    "photo": "IMG_3636",
-   "position": 5
+   "position": 5,
+   "cover": "https://coverartarchive.org/release-group/57ff0ef0-f19c-3b05-8dda-559d8f562c02/front-250"
   },
   {
    "artist": "Harry Connick, Jr.",
@@ -2615,7 +2825,8 @@
    "notes": "",
    "id": 218,
    "photo": "IMG_3636",
-   "position": 6
+   "position": 6,
+   "cover": "https://coverartarchive.org/release-group/71aa1122-7e3d-3cae-8c84-1d63ac36386d/front-250"
   },
   {
    "artist": "Harry Connick, Jr.",
@@ -2627,7 +2838,8 @@
    "notes": "",
    "id": 219,
    "photo": "IMG_3636",
-   "position": 7
+   "position": 7,
+   "cover": "https://coverartarchive.org/release-group/8ba659c9-1ad8-36da-9bbe-bd1639f02e10/front-250"
   },
   {
    "artist": "Ludovico Einaudi",
@@ -2639,7 +2851,8 @@
    "notes": "",
    "id": 220,
    "photo": "IMG_3636",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/bc0002f0-15c8-4c90-bf8b-c8d161978d84/front-250"
   },
   {
    "artist": "Carpenters",
@@ -2651,7 +2864,8 @@
    "notes": "",
    "id": 221,
    "photo": "IMG_3636",
-   "position": 9
+   "position": 9,
+   "cover": "https://coverartarchive.org/release-group/c7db7c0c-c36c-4771-89b2-e866a1220d68/front-250"
   },
   {
    "artist": "Nat King Cole",
@@ -2663,7 +2877,8 @@
    "notes": "Artist assumed from title",
    "id": 222,
    "photo": "IMG_3636",
-   "position": 10
+   "position": 10,
+   "noCover": true
   },
   {
    "artist": "Caro Emerald",
@@ -2675,7 +2890,8 @@
    "notes": "",
    "id": 223,
    "photo": "IMG_3636",
-   "position": 11
+   "position": 11,
+   "cover": "https://coverartarchive.org/release-group/32ffe5b0-d8e5-49a9-8363-2cd813aafdc3/front-250"
   },
   {
    "artist": "Neil Diamond",
@@ -2687,7 +2903,8 @@
    "notes": "",
    "id": 224,
    "photo": "IMG_3636",
-   "position": 12
+   "position": 12,
+   "cover": "https://coverartarchive.org/release-group/2e174e2b-e1a1-393d-9b80-b07d351a8483/front-250"
   },
   {
    "artist": "Andrea Bocelli",
@@ -2699,7 +2916,8 @@
    "notes": "",
    "id": 225,
    "photo": "IMG_3636",
-   "position": 13
+   "position": 13,
+   "noCover": true
   },
   {
    "artist": "Neil Diamond",
@@ -2711,7 +2929,8 @@
    "notes": "",
    "id": 226,
    "photo": "IMG_3636",
-   "position": 14
+   "position": 14,
+   "cover": "https://coverartarchive.org/release-group/fde895b2-464b-3d43-8d51-9403875758c5/front-250"
   },
   {
    "artist": "Frank Zappa / The Mothers of Invention",
@@ -2723,7 +2942,8 @@
    "notes": "",
    "id": 227,
    "photo": "IMG_3636",
-   "position": 15
+   "position": 15,
+   "noCover": true
   },
   {
    "artist": "Zappa / Beefheart / Mothers",
@@ -2735,7 +2955,8 @@
    "notes": "",
    "id": 228,
    "photo": "IMG_3636",
-   "position": 16
+   "position": 16,
+   "cover": "https://coverartarchive.org/release-group/fffcd038-f78f-3722-880e-42c91d79a477/front-250"
   },
   {
    "artist": "Frank Zappa",
@@ -2747,7 +2968,8 @@
    "notes": "",
    "id": 229,
    "photo": "IMG_3636",
-   "position": 17
+   "position": 17,
+   "cover": "https://coverartarchive.org/release-group/3f974fbd-9db8-3dff-9466-b9ae6fd9146c/front-250"
   },
   {
    "artist": "Bert Jansch and John Renbourn",
@@ -2759,7 +2981,8 @@
    "notes": "",
    "id": 230,
    "photo": "IMG_3636",
-   "position": 18
+   "position": 18,
+   "cover": "https://coverartarchive.org/release-group/f146c8e1-ac45-49f0-9723-2a54074d9037/front-250"
   },
   {
    "artist": "Various",
@@ -2771,7 +2994,8 @@
    "notes": "",
    "id": 231,
    "photo": "IMG_3636",
-   "position": 19
+   "position": 19,
+   "noCover": true
   },
   {
    "artist": "Robbie Williams",
@@ -2783,7 +3007,8 @@
    "notes": "",
    "id": 232,
    "photo": "IMG_3636",
-   "position": 20
+   "position": 20,
+   "cover": "https://coverartarchive.org/release-group/192bc8f6-f890-3a6f-9875-fde3f835bf1b/front-250"
   },
   {
    "artist": "Enya",
@@ -2795,7 +3020,8 @@
    "notes": "",
    "id": 233,
    "photo": "IMG_3636",
-   "position": 21
+   "position": 21,
+   "cover": "https://coverartarchive.org/release-group/289a0459-65d8-305a-aa7d-15b6e7ee329c/front-250"
   },
   {
    "artist": "Frank Zappa",
@@ -2807,7 +3033,8 @@
    "notes": "",
    "id": 234,
    "photo": "IMG_3636",
-   "position": 22
+   "position": 22,
+   "cover": "https://coverartarchive.org/release-group/b70fd4c3-d2f9-3322-8473-2c96f53171fc/front-250"
   },
   {
    "artist": "Frank Zappa / The Mothers of Invention",
@@ -2819,7 +3046,8 @@
    "notes": "",
    "id": 235,
    "photo": "IMG_3636",
-   "position": 23
+   "position": 23,
+   "noCover": true
   },
   {
    "artist": "Elvis Costello and the Attractions",
@@ -2831,7 +3059,8 @@
    "notes": "From the earlier photos; not visible in the December 22 set",
    "id": 236,
    "photo": "earlier",
-   "position": 0
+   "position": 0,
+   "noCover": true
   },
   {
    "artist": "Bizet – Troyanos, Domingo, Te Kanawa, Solti",
@@ -2843,7 +3072,8 @@
    "notes": "",
    "id": 237,
    "photo": "IMG_3645",
-   "position": 1
+   "position": 1,
+   "cover": "https://coverartarchive.org/release-group/196e98d0-fe20-47e0-92e3-23d46cca93a1/front-250"
   },
   {
    "artist": "Alan Bennett",
@@ -2855,7 +3085,8 @@
    "notes": "Blue BBC double case",
    "id": 238,
    "photo": "IMG_3645",
-   "position": 2
+   "position": 2,
+   "noCover": true
   },
   {
    "artist": "Neil Diamond",
@@ -2867,7 +3098,8 @@
    "notes": "",
    "id": 239,
    "photo": "IMG_3645",
-   "position": 3
+   "position": 3,
+   "cover": "https://coverartarchive.org/release-group/3aad5911-f0b2-3fd8-9ac7-ddb344703067/front-250"
   },
   {
    "artist": "Pet Shop Boys",
@@ -2879,7 +3111,8 @@
    "notes": "",
    "id": 240,
    "photo": "IMG_3645",
-   "position": 4
+   "position": 4,
+   "cover": "https://coverartarchive.org/release-group/6de9a233-13dd-30b5-ad30-61c5814774c5/front-250"
   },
   {
    "artist": "Peter Green's Fleetwood Mac",
@@ -2891,7 +3124,8 @@
    "notes": "",
    "id": 241,
    "photo": "IMG_3645",
-   "position": 5
+   "position": 5,
+   "noCover": true
   },
   {
    "artist": "James Taylor",
@@ -2903,7 +3137,8 @@
    "notes": "",
    "id": 242,
    "photo": "IMG_3645",
-   "position": 6
+   "position": 6,
+   "cover": "https://coverartarchive.org/release-group/a5fd3ef5-a9eb-36b6-92a1-72896d0ee310/front-250"
   },
   {
    "artist": "Glenn Miller",
@@ -2915,7 +3150,8 @@
    "notes": "",
    "id": 243,
    "photo": "IMG_3645",
-   "position": 7
+   "position": 7,
+   "cover": "https://coverartarchive.org/release-group/d3a58c95-f5c0-3319-8523-6c9d04a36edc/front-250"
   },
   {
    "artist": "Alexis Ffrench",
@@ -2927,7 +3163,8 @@
    "notes": "",
    "id": 244,
    "photo": "IMG_3645",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/d93ee9f0-fdd1-41b9-8152-3481ebb9b284/front-250"
   },
   {
    "artist": "Colin Hay",
@@ -2939,7 +3176,8 @@
    "notes": "",
    "id": 245,
    "photo": "IMG_3645",
-   "position": 9
+   "position": 9,
+   "cover": "https://coverartarchive.org/release-group/09a9055d-4a14-36a0-82ff-af583b97c137/front-250"
   },
   {
    "artist": "Caro Emerald",
@@ -2951,7 +3189,8 @@
    "notes": "",
    "id": 246,
    "photo": "IMG_3645",
-   "position": 10
+   "position": 10,
+   "cover": "https://coverartarchive.org/release-group/b7349e63-71c7-4cc8-a8ec-6a60a55f9798/front-250"
   },
   {
    "artist": "Various",
@@ -2963,7 +3202,8 @@
    "notes": "",
    "id": 247,
    "photo": "IMG_3645",
-   "position": 11
+   "position": 11,
+   "cover": "https://coverartarchive.org/release-group/4a7813b9-9e83-4537-b447-43dc768b2aa3/front-250"
   },
   {
    "artist": "Dan Gibson's Solitudes",
@@ -2975,7 +3215,8 @@
    "notes": "",
    "id": 248,
    "photo": "IMG_3644",
-   "position": 1
+   "position": 1,
+   "noCover": true
   },
   {
    "artist": "Nigel Kennedy Quintet",
@@ -2987,7 +3228,8 @@
    "notes": "",
    "id": 249,
    "photo": "IMG_3644",
-   "position": 2
+   "position": 2,
+   "cover": "https://coverartarchive.org/release-group/ef9636ba-7b58-4966-be60-2013f338fff4/front-250"
   },
   {
    "artist": "Elgar – Nigel Kennedy, Simon Rattle",
@@ -2999,7 +3241,8 @@
    "notes": "",
    "id": 250,
    "photo": "IMG_3644",
-   "position": 3
+   "position": 3,
+   "cover": "https://coverartarchive.org/release-group/02168bff-89c6-40dd-adb5-215bf0c4dbf1/front-250"
   },
   {
    "artist": "Various",
@@ -3011,7 +3254,8 @@
    "notes": "Spine shows only the title",
    "id": 251,
    "photo": "IMG_3644",
-   "position": 4
+   "position": 4,
+   "noCover": true
   },
   {
    "artist": "Vivaldi – Academy of St Martin in the Fields, Marriner",
@@ -3023,7 +3267,8 @@
    "notes": "",
    "id": 252,
    "photo": "IMG_3644",
-   "position": 5
+   "position": 5,
+   "cover": "https://coverartarchive.org/release-group/b0ebd1a7-ac26-40c3-b78d-d23512e69e1d/front-250"
   },
   {
    "artist": "Cat Stevens",
@@ -3035,7 +3280,8 @@
    "notes": "",
    "id": 253,
    "photo": "IMG_3644",
-   "position": 6
+   "position": 6,
+   "cover": "https://coverartarchive.org/release-group/418678e7-2807-3bed-a305-11b4181e533e/front-250"
   },
   {
    "artist": "The Utley Family",
@@ -3047,7 +3293,8 @@
    "notes": "Looks like a private or family CD",
    "id": 254,
    "photo": "IMG_3644",
-   "position": 7
+   "position": 7,
+   "noCover": true
   },
   {
    "artist": "King Crimson",
@@ -3059,7 +3306,8 @@
    "notes": "Title guessed from the spine artwork; a different edition from the DGM0503 copy",
    "id": 255,
    "photo": "IMG_3644",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/abe5a8ec-20c9-3d49-bb2d-4c371bf1ef25/front-250"
   },
   {
    "artist": "King Crimson",
@@ -3071,7 +3319,8 @@
    "notes": "Title guessed from the spine artwork; a different edition from the DGM0501 copy",
    "id": 256,
    "photo": "IMG_3644",
-   "position": 9
+   "position": 9,
+   "cover": "https://coverartarchive.org/release-group/a50636b5-5233-3329-a7f3-dba3d0e00ef7/front-250"
   },
   {
    "artist": "Ludovico Einaudi",
@@ -3083,7 +3332,8 @@
    "notes": "",
    "id": 257,
    "photo": "IMG_3644",
-   "position": 10
+   "position": 10,
+   "cover": "https://coverartarchive.org/release-group/90598a8a-a424-377f-8f42-81e3d1fa07c7/front-250"
   },
   {
    "artist": "Chris Dean and The Fabulous Syd Lawrence Orchestra",
@@ -3095,7 +3345,8 @@
    "notes": "",
    "id": 258,
    "photo": "IMG_3644",
-   "position": 11
+   "position": 11,
+   "noCover": true
   },
   {
    "artist": "Frank Sinatra",
@@ -3107,7 +3358,8 @@
    "notes": "",
    "id": 259,
    "photo": "IMG_3644",
-   "position": 12
+   "position": 12,
+   "noCover": true
   },
   {
    "artist": "Roxy Music",
@@ -3119,7 +3371,8 @@
    "notes": "",
    "id": 260,
    "photo": "IMG_3644",
-   "position": 13
+   "position": 13,
+   "cover": "https://coverartarchive.org/release-group/3ff6284f-88b0-3285-895a-61c733e6d4ca/front-250"
   },
   {
    "artist": "Caravan",
@@ -3131,7 +3384,8 @@
    "notes": "Second edition alongside the standard CD (8829832)",
    "id": 261,
    "photo": "IMG_3644",
-   "position": 14
+   "position": 14,
+   "cover": "https://coverartarchive.org/release-group/291c5ab1-5c4e-3898-993c-0416f9b38a65/front-250"
   },
   {
    "artist": "Led Zeppelin",
@@ -3143,7 +3397,8 @@
    "notes": "",
    "id": 262,
    "photo": "IMG_3643",
-   "position": 1
+   "position": 1,
+   "cover": "https://coverartarchive.org/release-group/115af8d3-65da-370a-b174-b42e82f470e5/front-250"
   },
   {
    "artist": "Jefferson Airplane",
@@ -3155,7 +3410,8 @@
    "notes": "",
    "id": 263,
    "photo": "IMG_3643",
-   "position": 2
+   "position": 2,
+   "cover": "https://coverartarchive.org/release-group/20ce79fe-2987-3506-87fb-82fa8d0c6850/front-250"
   },
   {
    "artist": "Isaac Hayes",
@@ -3167,7 +3423,8 @@
    "notes": "",
    "id": 264,
    "photo": "IMG_3643",
-   "position": 3
+   "position": 3,
+   "cover": "https://coverartarchive.org/release-group/e76d4f75-f09b-3f5b-aca9-44ac4489e58d/front-250"
   },
   {
    "artist": "Jefferson Airplane",
@@ -3179,7 +3436,8 @@
    "notes": "",
    "id": 265,
    "photo": "IMG_3643",
-   "position": 4
+   "position": 4,
+   "noCover": true
   },
   {
    "artist": "Noah and the Whale",
@@ -3191,7 +3449,8 @@
    "notes": "",
    "id": 266,
    "photo": "IMG_3643",
-   "position": 5
+   "position": 5,
+   "cover": "https://coverartarchive.org/release-group/4dffa9f5-6945-43d8-9aed-19f624bef0a1/front-250"
   },
   {
    "artist": "Cat Stevens",
@@ -3203,7 +3462,8 @@
    "notes": "",
    "id": 267,
    "photo": "IMG_3643",
-   "position": 6
+   "position": 6,
+   "cover": "https://coverartarchive.org/release-group/412367b1-736e-3cce-8e86-6f8bc067be98/front-250"
   },
   {
    "artist": "Noah and the Whale",
@@ -3215,7 +3475,8 @@
    "notes": "",
    "id": 268,
    "photo": "IMG_3643",
-   "position": 7
+   "position": 7,
+   "cover": "https://coverartarchive.org/release-group/ed74e5be-d67f-4bf3-aeac-b356877e8ea5/front-250"
   },
   {
    "artist": "Noah and the Whale",
@@ -3227,7 +3488,8 @@
    "notes": "",
    "id": 269,
    "photo": "IMG_3643",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/19606fc6-c237-418e-9010-30c375e59745/front-250"
   },
   {
    "artist": "Mumford & Sons",
@@ -3239,7 +3501,8 @@
    "notes": "",
    "id": 270,
    "photo": "IMG_3643",
-   "position": 9
+   "position": 9,
+   "cover": "https://coverartarchive.org/release-group/e098b168-2395-4be9-9bfa-ed6e8b488182/front-250"
   },
   {
    "artist": "The Lumineers",
@@ -3251,7 +3514,8 @@
    "notes": "Only the band name is legible; probably their first album",
    "id": 271,
    "photo": "IMG_3643",
-   "position": 10
+   "position": 10,
+   "cover": "https://coverartarchive.org/release-group/fbcd9e1c-6ae7-441c-905e-4cc9714b1da9/front-250"
   },
   {
    "artist": "Frank Zappa",
@@ -3263,7 +3527,8 @@
    "notes": "",
    "id": 272,
    "photo": "IMG_3643",
-   "position": 11
+   "position": 11,
+   "cover": "https://coverartarchive.org/release-group/d4aa1daa-3398-36c1-9e2f-675faf9c01b0/front-250"
   },
   {
    "artist": "Boy George",
@@ -3275,7 +3540,8 @@
    "notes": "",
    "id": 273,
    "photo": "IMG_3643",
-   "position": 12
+   "position": 12,
+   "cover": "https://coverartarchive.org/release-group/54b02768-7d93-4151-80d3-28d99f7bc9f3/front-250"
   },
   {
    "artist": "Simply Red",
@@ -3287,7 +3553,8 @@
    "notes": "",
    "id": 274,
    "photo": "IMG_3643",
-   "position": 13
+   "position": 13,
+   "cover": "https://coverartarchive.org/release-group/b49b6586-bfa3-36b4-aff5-7e01b0fd5211/front-250"
   },
   {
    "artist": "Transvision Vamp",
@@ -3299,7 +3566,8 @@
    "notes": "",
    "id": 275,
    "photo": "IMG_3643",
-   "position": 14
+   "position": 14,
+   "cover": "https://coverartarchive.org/release-group/629ab918-aabd-3885-9fe6-3ac87e76888d/front-250"
   },
   {
    "artist": "Toploader",
@@ -3311,7 +3579,8 @@
    "notes": "",
    "id": 276,
    "photo": "IMG_3643",
-   "position": 15
+   "position": 15,
+   "cover": "https://coverartarchive.org/release-group/0663f3c7-8bcc-3a39-8c12-ff5832e8690c/front-250"
   },
   {
    "artist": "Paul Kantner / Jefferson Starship",
@@ -3323,7 +3592,8 @@
    "notes": "",
    "id": 277,
    "photo": "IMG_3643",
-   "position": 16
+   "position": 16,
+   "cover": "https://coverartarchive.org/release-group/24ed42e2-ddd7-3c43-b8e0-cdac1b190bc6/front-250"
   },
   {
    "artist": "Roxy Music",
@@ -3335,7 +3605,8 @@
    "notes": "",
    "id": 278,
    "photo": "IMG_3643",
-   "position": 17
+   "position": 17,
+   "cover": "https://coverartarchive.org/release-group/0050c06d-21c3-300e-a212-bc79ad99473e/front-250"
   },
   {
    "artist": "Roxy Music",
@@ -3347,7 +3618,8 @@
    "notes": "",
    "id": 279,
    "photo": "IMG_3643",
-   "position": 18
+   "position": 18,
+   "cover": "https://coverartarchive.org/release-group/a50cff84-f6ed-315e-9754-10b572169bf3/front-250"
   },
   {
    "artist": "Roxy Music",
@@ -3359,7 +3631,8 @@
    "notes": "",
    "id": 280,
    "photo": "IMG_3643",
-   "position": 19
+   "position": 19,
+   "cover": "https://coverartarchive.org/release-group/b2d10ce6-bf86-3091-8c71-3e8330f4b748/front-250"
   },
   {
    "artist": "Roxy Music",
@@ -3371,7 +3644,8 @@
    "notes": "",
    "id": 281,
    "photo": "IMG_3643",
-   "position": 20
+   "position": 20,
+   "cover": "https://coverartarchive.org/release-group/72fd9993-17b8-3402-9f8d-c39cb3d2c27e/front-250"
   },
   {
    "artist": "Roxy Music",
@@ -3383,7 +3657,8 @@
    "notes": "",
    "id": 282,
    "photo": "IMG_3643",
-   "position": 21
+   "position": 21,
+   "cover": "https://coverartarchive.org/release-group/42268e91-863c-3dc3-a9c7-f6eea7a54462/front-250"
   },
   {
    "artist": "Grateful Dead",
@@ -3395,7 +3670,8 @@
    "notes": "DVD-Audio disc, separate from the CD (7599-27190-2)",
    "id": 283,
    "photo": "IMG_3643",
-   "position": 22
+   "position": 22,
+   "cover": "https://coverartarchive.org/release-group/994c2c59-d32f-304e-8f53-bda17a254f52/front-250"
   },
   {
    "artist": "Morrissey",
@@ -3407,7 +3683,8 @@
    "notes": "",
    "id": 284,
    "photo": "IMG_3643",
-   "position": 23
+   "position": 23,
+   "cover": "https://coverartarchive.org/release-group/659bd715-52ff-393d-9ffa-8fc494bbfeae/front-250"
   },
   {
    "artist": "",
@@ -3419,7 +3696,8 @@
    "notes": "Large sleeve at the right; not sure it's a CD",
    "id": 285,
    "photo": "IMG_3643",
-   "position": 24
+   "position": 24,
+   "noCover": true
   },
   {
    "artist": "Zappa / The Mothers of Invention",
@@ -3431,7 +3709,8 @@
    "notes": "",
    "id": 286,
    "photo": "IMG_3642",
-   "position": 1
+   "position": 1,
+   "cover": "https://coverartarchive.org/release-group/4ca2e6ee-7b75-3fba-9312-a1a4bfb4dc54/front-250"
   },
   {
    "artist": "Public Enemy",
@@ -3443,7 +3722,8 @@
    "notes": "",
    "id": 287,
    "photo": "IMG_3642",
-   "position": 2
+   "position": 2,
+   "cover": "https://coverartarchive.org/release-group/01921d99-9d15-3fce-8734-46e58327cfb7/front-250"
   },
   {
    "artist": "Captain Beefheart & His Magic Band",
@@ -3455,7 +3735,8 @@
    "notes": "",
    "id": 288,
    "photo": "IMG_3642",
-   "position": 3
+   "position": 3,
+   "cover": "https://coverartarchive.org/release-group/e6a580bd-5d29-3acd-a959-0bfab002ee6f/front-250"
   },
   {
    "artist": "The Doors",
@@ -3467,7 +3748,8 @@
    "notes": "",
    "id": 289,
    "photo": "IMG_3642",
-   "position": 4
+   "position": 4,
+   "cover": "https://coverartarchive.org/release-group/d92df91a-42e3-31c9-8ec6-982d08924448/front-250"
   },
   {
    "artist": "Alan Bennett",
@@ -3479,7 +3761,8 @@
    "notes": "Red BBC double case",
    "id": 290,
    "photo": "IMG_3642",
-   "position": 5
+   "position": 5,
+   "noCover": true
   },
   {
    "artist": "Everything But the Girl",
@@ -3491,7 +3774,8 @@
    "notes": "",
    "id": 291,
    "photo": "IMG_3642",
-   "position": 6
+   "position": 6,
+   "cover": "https://coverartarchive.org/release-group/f0ecff37-5df3-3c43-b9db-40c72c711ce4/front-250"
   },
   {
    "artist": "Everything But the Girl",
@@ -3503,7 +3787,8 @@
    "notes": "",
    "id": 292,
    "photo": "IMG_3642",
-   "position": 7
+   "position": 7,
+   "cover": "https://coverartarchive.org/release-group/22b2d567-92a5-307d-8080-e7cd9dc15089/front-250"
   },
   {
    "artist": "Grateful Dead",
@@ -3515,7 +3800,8 @@
    "notes": "",
    "id": 293,
    "photo": "IMG_3642",
-   "position": 8
+   "position": 8,
+   "cover": "https://coverartarchive.org/release-group/397ff8fb-3a22-4ba2-89eb-0a71b52ddb4f/front-250"
   },
   {
    "artist": "Juice Newton",
@@ -3527,7 +3813,8 @@
    "notes": "",
    "id": 294,
    "photo": "IMG_3642",
-   "position": 9
+   "position": 9,
+   "noCover": true
   },
   {
    "artist": "Commonwealth Youth Orchestra",
@@ -3539,7 +3826,8 @@
    "notes": "",
    "id": 295,
    "photo": "IMG_3642",
-   "position": 10
+   "position": 10,
+   "noCover": true
   },
   {
    "artist": "",
@@ -3563,7 +3851,8 @@
    "notes": "",
    "id": 297,
    "photo": "IMG_3642",
-   "position": 12
+   "position": 12,
+   "noCover": true
   },
   {
    "artist": "The Killers",
@@ -3575,7 +3864,8 @@
    "notes": "Only 'The Killers' is legible; title guessed from the spine design",
    "id": 298,
    "photo": "IMG_3642",
-   "position": 13
+   "position": 13,
+   "cover": "https://coverartarchive.org/release-group/485b458c-7b4f-38c4-a113-aa4ea29c3d6d/front-250"
   }
  ]
 }
