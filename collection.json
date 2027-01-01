@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "cds": [
   {
    "artist": "The Kinks",
@@ -12,7 +12,7 @@
    "id": 1,
    "photo": "IMG_3635",
    "position": 1,
-   "noCover": true
+   "cover": "https://www.worldofbooks.com/cdn/shop/files/5034408656021.jpg?v=1752511663&width=493"
   },
   {
    "artist": "Bob Dylan",
@@ -168,7 +168,7 @@
    "id": 13,
    "photo": "IMG_3635",
    "position": 13,
-   "noCover": true
+   "cover": "https://i.scdn.co/image/ab67616d00001e0206429c995db9b1ed6c0b38c2"
   },
   {
    "artist": "Kaiser Chiefs",
@@ -555,7 +555,7 @@
    "id": 43,
    "photo": "IMG_3633",
    "position": 5,
-   "noCover": true
+   "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl7333rs5RI8RxCS5FJL-j8u1G8ySFzY45gPiZtv88ng&s=10"
   },
   {
    "artist": "Morrissey",
@@ -684,7 +684,7 @@
    "id": 53,
    "photo": "IMG_3633",
    "position": 15,
-   "noCover": true
+   "cover": "https://images.genius.com/894446aeb4b171ef1c03598807783eb4.600x600x1.jpg"
   },
   {
    "artist": "Various",
@@ -1022,7 +1022,7 @@
    "id": 79,
    "photo": "IMG_3631",
    "position": 3,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/1tIAAOSwvtRdfLOk/s-l1600.jpg"
   },
   {
    "artist": "Julian Cope",
@@ -1061,7 +1061,7 @@
    "id": 82,
    "photo": "IMG_3631",
    "position": 6,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/TM8AAeSwKD5rE5Xs/s-l500.png"
   },
   {
    "artist": "Various",
@@ -1100,7 +1100,7 @@
    "id": 85,
    "photo": "IMG_3631",
    "position": 9,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/QA4AAeSwcrtrHJF-/s-l960.jpg"
   },
   {
    "artist": "Various",
@@ -1956,7 +1956,7 @@
    "id": 151,
    "photo": "IMG_3640",
    "position": 14,
-   "cover": "￼https://i.ebayimg.com/images/g/bOwAAeSwSgFqSx8j/s-l1600.jpg"
+   "cover": "https://i.ebayimg.com/images/g/ZXQAAOSwNZ9kBByU/s-l1600.jpg"
   },
   {
    "artist": "John Coltrane",
@@ -2086,7 +2086,7 @@
    "id": 161,
    "photo": "IMG_3639",
    "position": 1,
-   "noCover": true
+   "cover": "https://m.media-amazon.com/images/I/91BmkohsOBL._UF350,350_QL50_.jpg"
   },
   {
    "artist": "Franz Ferdinand",
@@ -2125,7 +2125,7 @@
    "id": 164,
    "photo": "IMG_3639",
    "position": 4,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/f1kAAOSwISxjRmkV/s-l960.jpg"
   },
   {
    "artist": "Domingo, Carreras, Pavarotti",
@@ -2138,7 +2138,7 @@
    "id": 165,
    "photo": "IMG_3639",
    "position": 5,
-   "noCover": true
+   "cover": "https://cdn.hmv.com/r/w-1280/hmv/files/65/652d8be8-195e-47f1-9a93-bf7dd8ad7957.jpg"
   },
   {
    "artist": "Carreras, Domingo, Berganza, Kraus, Caballé",
@@ -2151,7 +2151,7 @@
    "id": 166,
    "photo": "IMG_3639",
    "position": 6,
-   "noCover": true
+   "cover": "https://i.discogs.com/nLvr8QrMK4XCc9Qap2Q4LjugnifKR-YORQYGIzNK4CQ/rs:fit/g:sm/q:40/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTQw/MjI1LTE1ODQ0NTQy/MjItODc2OC5qcGVn.jpeg"
   },
   {
    "artist": "Pavarotti, Sutherland, Domingo, Te Kanawa, Carreras",
@@ -2319,7 +2319,7 @@
    "id": 179,
    "photo": "IMG_3639",
    "position": 19,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/jYgAAOSw8ntlvm86/s-l400.jpg"
   },
   {
    "artist": "Erik Satie",
@@ -2332,7 +2332,7 @@
    "id": 180,
    "photo": "IMG_3639",
    "position": 20,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/Lf8AAeSw9SVqhLbs/s-l960.jpg"
   },
   {
    "artist": "Various",
@@ -2436,7 +2436,7 @@
    "id": 188,
    "photo": "IMG_3638",
    "position": 7,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/ASsAAeSw8s5pjtNB/s-l1600.jpg"
   },
   {
    "artist": "Mozart",
@@ -2501,7 +2501,7 @@
    "id": 193,
    "photo": "IMG_3638",
    "position": 12,
-   "noCover": true
+   "cover": "https://i.scdn.co/image/ab67616d00001e02f3ba2801eefe70f45e86668c"
   },
   {
    "artist": "Fuchs / Weber – Paul Meyer, Carmina Quartet",
@@ -2527,7 +2527,7 @@
    "id": 195,
    "photo": "IMG_3638",
    "position": 14,
-   "noCover": true
+   "cover": "https://i.discogs.com/H9lpS3LMa6pyTvtZvhA-Qh4_ZbsR9J2wobALW5KgJug/rs:fit/g:sm/q:40/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NTIx/MjktMTQ3NzYyMjU0/NC0zNzgyLmpwZWc.jpeg"
   },
   {
    "artist": "Prokofiev / Shostakovich",
@@ -2540,7 +2540,7 @@
    "id": 196,
    "photo": "IMG_3638",
    "position": 15,
-   "noCover": true
+   "cover": "https://i.discogs.com/seLzujZZs3XUwYCggYjDJINIWzb1Oj0eo_7xl7dG2N0/rs:fit/g:sm/q:40/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Mzgy/NzEtMTQ1MjAzMDMw/MS05NTQwLmpwZWc.jpeg"
   },
   {
    "artist": "Prokofiev – Maazel, The Cleveland Orchestra",
@@ -2631,7 +2631,7 @@
    "id": 203,
    "photo": "IMG_3637",
    "position": 6,
-   "noCover": true
+   "cover": "https://www.worldofbooks.com/cdn/shop/files/B00000B9EC.jpg?v=1751288816&width=493"
   },
   {
    "artist": "Pink Floyd",
@@ -2696,7 +2696,7 @@
    "id": 208,
    "photo": "IMG_3637",
    "position": 11,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/d9kAAeSwLQ1p2tXA/s-l1600.jpg"
   },
   {
    "artist": "Toots & The Maytals",
@@ -2709,7 +2709,7 @@
    "id": 209,
    "photo": "IMG_3637",
    "position": 12,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/IgMAAOSwQ9BgQ9TX/s-l400.jpg"
   },
   {
    "artist": "Grateful Dead",
@@ -2878,7 +2878,7 @@
    "id": 222,
    "photo": "IMG_3636",
    "position": 10,
-   "noCover": true
+   "cover": "https://i.discogs.com/3tLdMyPOhxrglj4Q6dXqdXr24NFIN4zADlFGlwXE7Wg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDM4/NDQzLTE0OTA1NDMx/NTQtNTQ2Mi5qcGVn.jpeg"
   },
   {
    "artist": "Caro Emerald",
@@ -2917,7 +2917,7 @@
    "id": 225,
    "photo": "IMG_3636",
    "position": 13,
-   "noCover": true
+   "cover": "https://www.musicmagpie.co.uk/store/spree/products/5392198/product/MUS000253176.jpg?20201007002155"
   },
   {
    "artist": "Neil Diamond",
@@ -2943,7 +2943,7 @@
    "id": 227,
    "photo": "IMG_3636",
    "position": 15,
-   "noCover": true
+   "cover": "https://upload.wikimedia.org/wikipedia/en/7/79/Frank_Zappa_-_Burnt_Weeny_Sandwich.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
   },
   {
    "artist": "Zappa / Beefheart / Mothers",
@@ -2995,7 +2995,7 @@
    "id": 231,
    "photo": "IMG_3636",
    "position": 19,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/X7IAAeSw3XppNQdc/s-l960.jpg"
   },
   {
    "artist": "Robbie Williams",
@@ -3047,7 +3047,7 @@
    "id": 235,
    "photo": "IMG_3636",
    "position": 23,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/yXAAAeSwAxxrEUDc/s-l1600.png"
   },
   {
    "artist": "Elvis Costello and the Attractions",
@@ -3060,7 +3060,7 @@
    "id": 236,
    "photo": "earlier",
    "position": 0,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/YR0AAeSwhcFrM0ID/s-l1600.jpg"
   },
   {
    "artist": "Bizet – Troyanos, Domingo, Te Kanawa, Solti",
@@ -3086,7 +3086,7 @@
    "id": 238,
    "photo": "IMG_3645",
    "position": 2,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/Gw4AAOSwjiFjRk9q/s-l960.jpg"
   },
   {
    "artist": "Neil Diamond",
@@ -3125,7 +3125,7 @@
    "id": 241,
    "photo": "IMG_3645",
    "position": 5,
-   "noCover": true
+   "cover": "https://cdn.onbuy.com/product/65b388a45ff93/990-990/pbfsx5c.jpg"
   },
   {
    "artist": "James Taylor",
@@ -3216,7 +3216,7 @@
    "id": 248,
    "photo": "IMG_3644",
    "position": 1,
-   "noCover": true
+   "cover": "https://m.media-amazon.com/images/I/61TN3JK5ZSL._AC_.jpg"
   },
   {
    "artist": "Nigel Kennedy Quintet",
@@ -3346,7 +3346,7 @@
    "id": 258,
    "photo": "IMG_3644",
    "position": 11,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/fPcAAOSw3ClhLQ6h/s-l1600.jpg"
   },
   {
    "artist": "Frank Sinatra",
@@ -3359,7 +3359,7 @@
    "id": 259,
    "photo": "IMG_3644",
    "position": 12,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/peIAAOSwbSBhrvI9/s-l1600.png"
   },
   {
    "artist": "Roxy Music",
@@ -3437,7 +3437,7 @@
    "id": 265,
    "photo": "IMG_3643",
    "position": 4,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/wWMAAOSwQ4xiF7fK/s-l1600.jpg"
   },
   {
    "artist": "Noah and the Whale",
@@ -3762,7 +3762,7 @@
    "id": 290,
    "photo": "IMG_3642",
    "position": 5,
-   "noCover": true
+   "cover": "https://www.worldofbooks.com/cdn/shop/files/0563558946.jpg?v=1751294256&width=493"
   },
   {
    "artist": "Everything But the Girl",
@@ -3814,7 +3814,7 @@
    "id": 294,
    "photo": "IMG_3642",
    "position": 9,
-   "noCover": true
+   "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9lYVa-tHYw4JlubTcpfuiB3nIeNPNtV54M7yb5FtaEg&s=10"
   },
   {
    "artist": "Commonwealth Youth Orchestra",
@@ -3852,7 +3852,7 @@
    "id": 297,
    "photo": "IMG_3642",
    "position": 12,
-   "noCover": true
+   "cover": "https://i.ebayimg.com/images/g/aksAAeSw87xqczoT/s-l1600.jpg"
   },
   {
    "artist": "The Killers",
